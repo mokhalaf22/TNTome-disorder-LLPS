@@ -1,0 +1,8 @@
+network	nodes	edges	mean_degree	n_hubs	original_hubs_retained	top21_overlap	degree_rank_correlation	largest_component
+combined >= 0.4 (manuscript)	209	2200	21.05263157894737	21	21	21	1.0	206
+combined >= 0.7	180	856	9.511111111111111	20	17	17	0.8923047418196016	156
+combined >= 0.9	141	336	4.76595744680851	15	12	14	0.7645449749101053	83
+experimental channel >= 0.4	159	438	5.509433962264151	18	10	11	0.7109818459788386	136
+experimental channel >= 0.7	100	160	3.2	12	2	4	0.2453976888560825	37
+experimental or curated database >= 0.4	180	716	7.955555555555556	18	13	13	0.7915065920127836	167
+without text mining (other channels combined >= 0.4)	194	1446	14.907216494845361	22	17	16	0.9436537079315657	188

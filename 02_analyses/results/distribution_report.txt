@@ -1,0 +1,84 @@
+=== pLLPS by disorder class (all TNTome proteins) ===
+       disorder_class    n  n_scored  coverage_pct  median_pLLPS  mean_pLLPS  q25_pLLPS  q75_pLLPS  n_drivers  pct_drivers_of_scored  ci95_low  ci95_high
+       Mostly Ordered  443       443       100.000         0.169       0.191      0.134      0.217          2                  0.451     0.124      1.631
+ Partially Disordered  304       304       100.000         0.288       0.330      0.193      0.408         30                  9.868     7.000     13.738
+Moderately Disordered  174       174       100.000         0.553       0.569      0.339      0.804         79                 45.402    38.184     52.820
+    Highly Disordered  255       253        99.216         0.989       0.872      0.860      0.998        219                 86.561    81.808     90.221
+          All classes 1177      1174        99.745         0.282       0.430      0.170      0.681        330                 28.109    25.612     30.749
+scores by source: {'revision run': 769, 'final run (highly disordered set)': 253, 'January 2026 run': 152, 'not scored': 3} | not scored: [['TMSB10', 44], ['TMSB4X', 44], ['TXNRD1', 649]]
+Kruskal-Wallis across classes p = 5.17e-155; chi-square on driver counts across classes p = 3.58e-145
+pLLPS vs PPIDR over all scored proteins: Spearman rho = 0.789, p = 2.35e-250 (n = 1174)
+predicted drivers in the whole TNTome: 330 of 1174 (28.1%); inside the highly disordered class 219 (66.4% of all drivers); outside it 111
+   share of all drivers by class: Mostly Ordered 2, Partially Disordered 30, Moderately Disordered 79, Highly Disordered 219
+proteins below 30% disorder: 747 scored; drivers 32 (4.3%)
+   the two mostly ordered drivers: TPP2 (P29144, PPIDR 8.8%, pLLPS 0.693, longest IDR 26); PRKDC (P78527, PPIDR 9.6%, pLLPS 0.652, longest IDR 101)
+   Mostly Ordered: January run n = 68, drivers 0.0%, median 0.155; revision run n = 375, drivers 0.5%, median 0.170
+   Partially Disordered: January run n = 43, drivers 0.0%, median 0.207; revision run n = 261, drivers 11.5%, median 0.300
+   Moderately Disordered: January run n = 41, drivers 36.6%, median 0.417; revision run n = 133, drivers 48.1%, median 0.587
+driver fraction by class at other pLLPS cut-offs: >= 0.5: 1.8/17.4/57.5/90.5 (all 33.2); >= 0.6: 0.5/9.9/45.4/86.6 (all 28.1); >= 0.7: 0.0/4.6/35.6/84.2 (all 24.6); >= 0.8: 0.0/3.0/25.9/78.3 (all 21.5)
+driver fraction by PPIDR bin:
+             n  drivers  median_pLLPS  pct_drivers
+PPIDR_MDP                                         
+[0, 10)    443        2         0.169        0.451
+[10, 20)   180       11         0.237        6.111
+[20, 30)   124       19         0.372       15.323
+[30, 40)    89       32         0.489       35.955
+[40, 50)    85       47         0.640       55.294
+[50, 60)    67       54         0.942       80.597
+[60, 70)    63       56         0.976       88.889
+[70, 80)    49       43         0.995       87.755
+[80, 101)   74       66         0.998       89.189
+
+=== Local disordered regions: do less disordered proteins reach the driver threshold through a long IDR? ===
+       disorder_class   n  median_longest_IDR  pct_with_IDR_30_or_longer  pct_with_IDR_50_or_longer  pct_with_IDR_100_or_longer  n_with_IDR_50  drivers_with_IDR_50  pct_drivers_with_IDR_50  n_without_IDR_50  drivers_without_IDR_50  pct_drivers_without_IDR_50
+       Mostly Ordered 443                 6.0                        5.6                        1.6                         0.7              7                    1                     14.3               436                       1                         0.2
+ Partially Disordered 304                36.0                       62.2                       30.9                         3.9             94                   18                     19.1               210                      12                         5.7
+Moderately Disordered 174                68.5                       93.1                       73.6                        33.9            128                   66                     51.6                46                      13                        28.3
+    Highly Disordered 253               161.0                       99.2                       96.0                        72.3            243                  219                     90.1                10                       0                         0.0
+outside the highly disordered class (n = 921): pLLPS vs longest IDR length, Spearman rho = 0.699, p = 1.0e-135; median longest IDR of the 111 drivers = 85 residues vs 16 for non-drivers
+   with an IDR of 50 residues or more: 85 drivers of 229 (37.1%); without: 26 of 692 (3.8%); odds ratio 15.1, p = 4.1e-35
+   driver fraction outside the highly disordered class by longest IDR (residues):
+                      n  drivers  median_pLLPS  pct_drivers
+Longest_IDR_Length                                         
+[0, 20)             460        3         0.164        0.652
+[20, 30)             85        7         0.242        8.235
+[30, 50)            147       16         0.280       10.884
+[50, 75)            104       23         0.402       22.115
+[75, 100)            51       16         0.496       31.373
+[100, 150)           52       32         0.641       61.538
+[150, 10000)         22       14         0.839       63.636
+   the 111 drivers outside the highly disordered class, by curated location: {'Nucleus and cytoplasm': 30, 'Cytoplasm': 18, 'Nucleus only': 17, 'Cell membrane / junction': 15, 'Cytoskeleton': 12, 'No curated location': 12, 'Secreted': 2, 'Other': 2, 'ER / Golgi / endo-lysosomal': 2, 'Mitochondrion': 1}
+   highest scoring: PLEC (1.00; 44%), TRIM28 (0.99; 46%), CTTN (0.99; 49%), FAM120A (0.98; 39%), CTNND1 (0.98; 45%), ARFGAP1 (0.98; 27%), HNRNPH2 (0.98; 26%), PPM1G (0.98; 49%), RPS10 (0.96; 47%), KRT5 (0.96; 45%), USP10 (0.96; 43%), HNRNPH1 (0.95; 25%), CCAR2 (0.94; 49%), RPLP1 (0.94; 46%), FN1 (0.93; 31%), BIN1 (0.93; 48%), CRIP2 (0.93; 24%), HNRNPL (0.92; 40%), BAIAP2 (0.92; 46%), EEF1D (0.92; 48%), DAG1 (0.92; 41%), FAM98B (0.91; 44%), EIF3C (0.90; 37%), HNRNPK (0.90; 41%), PCBP2 (0.90; 15%)
+
+=== Sensitivity of the driver fraction in the highly disordered set ===
+                                               set   n  drivers   pct  ci95_low  ci95_high
+             All scored highly disordered proteins 253      219 86.56     81.81      90.22
+Without PTMA and MARCKSL1 (glycine-extended input) 251      217 86.45     81.67      90.14
+                          Without the tropomyosins 250      216 86.40     81.60      90.10
+                                Without both pairs 248      214 86.29     81.45      90.02
+            Without all tropomyosin-family entries 248      215 86.69     81.90      90.37
+                Reviewed (Swiss-Prot) entries only 247      214 86.64     81.83      90.33
+glycine-extended and tropomyosin rows:
+UniProt_ID     Gene  Length  PPIDR_MDP  PPIDR_VSL2B  PPIDR_IUPred_L  pLLPS  Is_TrEMBL_entry
+A0A087WWU8     TPM3     227     91.630      100.000          33.040  0.347             True
+    P06454     PTMA     111    100.000      100.000         100.000  0.995            False
+    Q5TCU3     TPM2     284     98.239      100.000          60.563  0.713             True
+    P67936     TPM4     248     94.758       99.194          50.000  0.888            False
+    P49006 MARCKSL1     195    100.000      100.000         100.000  0.997            False
+    H7BYY1     TPM1     248     99.597      100.000          52.823  0.777             True
+    P09493     TPM1     284     90.493       99.648          46.831  0.889            False
+
+=== What tracks pLLPS inside the highly disordered set (n = 253) ===
+       variable  spearman_rho  spearman_p  pearson_r  pearson_p
+    PPIDR (MDP)         0.396    6.52e-11      0.158     0.0119
+Sequence length         0.632    1.39e-29      0.282    5.2e-06
+   log10 length         0.632    1.39e-29      0.542   9.65e-21
+     log10 iBAQ        -0.322    1.71e-07     -0.343   2.08e-08
+partial Spearman: pLLPS~PPIDR given length = 0.443 (p = 1.6e-13); pLLPS~length given PPIDR = 0.654 (p = 4.3e-32)
+non-drivers (34): median length 148, ribosomal 13; drivers (219): median length 424; Mann-Whitney p = 4.3e-13
+
+=== Is the disorder distribution bimodal? ===
+n = 1176; skewness = 0.95; excess kurtosis = -0.20; bimodality coefficient = 0.679 (0.555 = uniform; the coefficient is inflated by skew)
+kernel density at the rule-of-thumb bandwidth (5.94): 1 mode(s)
+Silverman's test of one mode against more: critical bandwidth = 5.08, bootstrap p = 0.676 (B = 500); a large p means unimodality is not rejected
+share of proteins by decile of PPIDR: [37.7, 15.3, 10.5, 7.6, 7.2, 5.7, 5.4, 4.2, 3.7, 2.7]

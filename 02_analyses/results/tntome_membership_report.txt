@@ -1,0 +1,71 @@
+U2OS proteins with whole-cell copy numbers and disorder predictions: 7261 (TNTome 1079, control 6182)
+
+=== Share of the U2OS proteome found in the TNTome, by whole-cell abundance ===
+         copies_min  copies_max  n_U2OS  n_in_TNTome  pct_in_TNTome
+stratum                                                            
+1             500.0     11665.8    4857          108            2.2
+2           11672.8     29341.2     796          108           13.6
+3           29672.1     55223.2     456          108           23.7
+4           55477.6     85067.3     262          108           41.2
+5           85224.4    137690.1     234          107           45.7
+6          138070.5    217844.1     165          108           65.5
+7          219733.8    335729.4     138          108           78.3
+8          336822.8    594150.5     127          108           85.0
+9          595930.2   1315662.6     116          108           93.1
+10        1321430.0  20000000.0     110          108           98.2
+median copies per cell: TNTome 138,071; control 1,714; Mann-Whitney p = 0.0e+00
+
+=== Membership of the TNTome by curated location (odds ratio above 1: over-represented in the TNTome) ===
+                                                 location  n_TNTome  pct_TNTome  n_control  pct_control  odds_ratio        p  odds_ratio_equal_abundance  p_equal_abundance      fdr  fdr_equal_abundance
+                                 Cell membrane / junction        97           9        612          9.9         0.9    0.374                        2.45           2.69e-11    0.374             2.19e-10
+                                                 Secreted        28         2.6        124            2         1.3    0.206                        5.24           4.87e-11    0.232             2.19e-10
+                                             Cytoskeleton        80         7.4        376          6.1        1.24    0.102                         1.1              0.699    0.152                0.699
+                                                Cytoplasm       221        20.5        711         11.5        1.98 1.29e-14                        1.27             0.0664 1.16e-13               0.0996
+                                    Nucleus and cytoplasm       290        26.9       1074         17.4        1.75 1.34e-12                        1.07              0.609 6.02e-12                0.685
+                                             Nucleus only       123        11.4       1234           20        0.52 3.14e-12                        0.62           0.000202 9.43e-12             0.000605
+                                            Mitochondrion        64         5.9        576          9.3        0.61 0.000189                        0.66             0.0163  0.00034               0.0294
+                              ER / Golgi / endo-lysosomal        81         7.5        815         13.2        0.53 4.05e-08                        0.77             0.0887 9.11e-08                0.114
+                                                    Other         5         0.5         48          0.8        0.59    0.334                         0.7              0.948      NaN                  NaN
+                                      No curated location        90         8.3        612          9.9        0.83    0.118                        0.66             0.0106    0.152               0.0239
+Any nuclear annotation (the two nuclear classes together)       413        38.3       2308         37.3        1.04    0.562                        0.79             0.0171      NaN                  NaN
+
+=== Whole-cell abundance of the hubs of the driver network ===
+hubs with copy numbers: 21 of 21; median 367,869 copies per cell (range 18,871-11,658,442); percentile among U2OS proteins: median 95.4, minimum 72.6; among the 10% most abundant: 18; in the two highest abundance strata: 7
+all TNTome proteins: median percentile 91.0
+
+=== RNA-binding proteins by UniProt keyword ===
+agreement with the role class of the manuscript among TNTome proteins: role class 267; keyword "RNA-binding" 160; both 94; keyword "RNA-binding", "mRNA processing" or "mRNA splicing" 179; both 112
+all 1177 TNTome proteins: keyword "RNA-binding" 166; by role class of the manuscript: {'RNA-binding / RNA processing': 98, 'Translation machinery': 67, 'Other cytosolic and nuclear': 1}
+TNTome proteins with copy numbers and the keyword (160) by role class: {'RNA-binding / RNA processing': 94, 'Translation machinery': 65, 'Other cytosolic and nuclear': 1}
+TNTome proteins with copy numbers, keyword "RNA-binding" without the translation keywords (128) by role class: {'RNA-binding / RNA processing': 92, 'Translation machinery': 35, 'Other cytosolic and nuclear': 1}
+hubs with the keyword: 21 of 21; without: []
+                                                                                            group  n_TNTome  pct_TNTome  n_control  pct_control  odds_ratio        p  odds_ratio_equal_abundance  p_equal_abundance
+                                                                            RNA-binding (keyword)       160        14.8        390          6.3        2.59 4.58e-19                        1.46             0.0077
+                                         RNA-binding, mRNA processing or mRNA splicing (keywords)       179        16.6        533          8.6        2.11 3.51e-14                        1.27             0.0784
+                                                    RNA-binding (keyword), any nuclear annotation       126        11.7        285          4.6        2.74 3.98e-17                        1.39             0.0413
+                                                              RNA-binding (keyword), nucleus only        46         4.3        145          2.3        1.85 0.000614                        1.12              0.665
+                                                     RNA-binding (keyword), nucleus and cytoplasm        80         7.4        140          2.3        3.46 1.15e-15                        1.67             0.0275
+                                                     RNA-binding (keyword), no nuclear annotation        34         3.2        105          1.7        1.88  0.00244                        1.64              0.119
+            RNA-binding (keyword), without ribosomal proteins and protein biosynthesis (keywords)       128        11.9        376          6.1        2.08 1.26e-10                         1.3             0.0841
+         RNA-binding (keyword), without ribosomal proteins and protein biosynthesis, nucleus only        46         4.3        145          2.3        1.85 0.000614                        1.12              0.665
+RNA-binding (keyword), without ribosomal proteins and protein biosynthesis, nucleus and cytoplasm        65           6        138          2.2        2.81 3.48e-10                        1.42               0.16
+                                           Ribosomal proteins and protein biosynthesis (keywords)       137        12.7        126            2        6.99  1.6e-47                        3.19           4.92e-07
+RNA-binding (keyword) at equal abundance and equal location: odds ratio 1.73, p = 0.00037
+share of RNA-binding proteins (keyword) found in the TNTome by abundance stratum (%): [4, 18, 25, 50, 67, 67, 82, 83, 92, 100] | n: [250, 85, 55, 24, 30, 24, 28, 18, 12, 24]
+
+=== Robustness: finer abundance matching ===
+                                       group  or_10_strata  p_10_strata  or_50_strata  p_50_strata  or_logistic_cubic_log_copies  p_logistic
+                       RNA-binding (keyword)          1.46       0.0077          1.43       0.0137                          1.42      0.0131
+         RNA-binding (keyword), nucleus only          1.12        0.665          1.07        0.829                           1.1       0.686
+RNA-binding (keyword), nucleus and cytoplasm          1.67       0.0275          1.64       0.0369                          1.54      0.0384
+                                Nucleus only         0.616     0.000202         0.603     0.000106                         0.613    0.000151
+                       Nucleus and cytoplasm          1.07        0.609          1.04        0.786                          1.03       0.782
+                    Cell membrane / junction          2.45     2.69e-11          2.78      7.2e-14                          3.12    4.25e-13
+                                    Secreted          5.24     4.87e-11          5.97     4.02e-11                          6.65    1.24e-11
+within the ten strata, median copies per cell of RNA-binding (keyword) against other proteins: [('1,520', '723'), ('18,129', '18,442'), ('40,043', '40,125'), ('73,110', '67,078')] ...
+
+=== Nuclear RNA-binding proteins among the predicted drivers of the TNTome ===
+predicted drivers: 330; RNA-binding class with a nuclear annotation: 96 (nucleus only 48; nucleus and cytoplasm 48)
+with copy numbers: 90; median 77,641 copies per cell; median percentile among U2OS proteins 87.1
+
+table for Supplementary Data 1: 30 rows

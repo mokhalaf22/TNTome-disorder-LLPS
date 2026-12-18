@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+*.pyc
+02_analyses/figures/alphafold_panels/render_panels.py
+02_analyses/figures/alphafold_panels/render_log.txt

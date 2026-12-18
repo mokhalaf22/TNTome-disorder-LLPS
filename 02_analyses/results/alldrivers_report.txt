@@ -1,0 +1,94 @@
+drivers over the whole TNTome: 330 of 1174 scored; inside the highly disordered class 219; outside 111
+
+=== Compartment tables (Fisher exact, BH over six compartments) ===
+D219: drivers in the highly disordered class (219) vs all other TNTome proteins (958)
+  compartment  group_in  group_out  rest_in  rest_out  group_pct  rest_pct  odds_ratio  fisher_p   fdr
+      Nuclear       127         92      442       516     57.991    46.138       1.612     0.002 0.003
+ Cytoskeletal        45        174      134       824     20.548    13.987       1.590     0.021 0.026
+     Membrane       108        111      542       416     49.315    56.576       0.747     0.060 0.060
+      Exosome        49        170      508       450     22.374    53.027       0.255     0.000 0.000
+    Ribosomal         7        212       83       875      3.196     8.664       0.348     0.004 0.007
+Mitochondrial         5        214      148       810      2.283    15.449       0.128     0.000 0.000
+D330: all drivers (330) vs all scored non-drivers (844)
+  compartment  group_in  group_out  rest_in  rest_out  group_pct  rest_pct  odds_ratio  fisher_p   fdr
+      Nuclear       187        143      381       463     56.667    45.142       1.589     0.000 0.001
+ Cytoskeletal        67        263      110       734     20.303    13.033       1.700     0.003 0.004
+     Membrane       177        153      473       371     53.636    56.043       0.907     0.473 0.473
+      Exosome        97        233      459       385     29.394    54.384       0.349     0.000 0.000
+    Ribosomal        16        314       74       770      4.848     8.768       0.530     0.027 0.033
+Mitochondrial        13        317      139       705      3.939    16.469       0.208     0.000 0.000
+D111: drivers outside the highly disordered class (111) vs non-drivers outside it (810)
+  compartment  group_in  group_out  rest_in  rest_out  group_pct  rest_pct  odds_ratio  fisher_p   fdr
+      Nuclear        60         51      371       439     54.054    45.802       1.392     0.106 0.159
+ Cytoskeletal        22         89      105       705     19.820    12.963       1.660     0.056 0.113
+     Membrane        69         42      453       357     62.162    55.926       1.295     0.222 0.266
+      Exosome        48         63      446       364     43.243    55.062       0.622     0.020 0.060
+    Ribosomal         9        102       61       749      8.108     7.531       1.083     0.848 0.848
+Mitochondrial         8        103      137       673      7.207    16.914       0.382     0.008 0.047
+
+=== Drivers by curated location and by role class ===
+            grouping                                                group  n_scored  drivers_all  pct_drivers_all  drivers_in_HD_class  drivers_outside_HD_class  median_pLLPS  median_PPIDR
+Localization_primary                             Cell membrane / junction       111           23             20.7                    8                        15           0.3          14.5
+Localization_primary                                            Cytoplasm       238           45             18.9                   27                        18           0.2          13.2
+Localization_primary                                         Cytoskeleton        95           38             40.0                   26                        12           0.3          23.8
+Localization_primary                          ER / Golgi / endo-lysosomal        85           13             15.3                   11                         2           0.3          11.8
+Localization_primary                                        Mitochondrion        65            1              1.5                    0                         1           0.2           3.1
+Localization_primary                                  No curated location       104           26             25.0                   14                        12           0.3          15.9
+Localization_primary                                Nucleus and cytoplasm       302          101             33.4                   71                        30           0.3          21.8
+Localization_primary                                         Nucleus only       136           73             53.7                   56                        17           0.6          46.6
+Localization_primary                                                Other         6            2             33.3                    0                         2           0.3          20.5
+Localization_primary                                             Secreted        32            8             25.0                    6                         2           0.2           8.2
+          Role_class Organelle (mitochondrion, ER, Golgi, endo-lysosomal)       113           10              8.8                    9                         1           0.2           7.2
+          Role_class                          Other cytosolic and nuclear       408           91             22.3                   56                        35           0.2          12.7
+          Role_class                         RNA-binding / RNA processing       280          123             43.9                   92                        31           0.5          30.9
+          Role_class         Structural: membrane, adhesion, cytoskeleton       170           45             26.5                   27                        18           0.3          15.1
+          Role_class                                Translation machinery       203           61             30.0                   35                        26           0.3          26.6
+driver share differs by Localization_primary: chi-square p = 3.6e-17
+driver share differs by Role_class: chi-square p = 7.4e-13
+
+=== GO enrichment against the TNTome background: D219 versus D330 ===
+enriched terms (FDR < 0.05): D219 34; D330 48; shared 29; depleted: D219 18; D330 19
+  top enriched for D330:
+     RNA binding                                                172/330 vs 246/844  OR  2.65  FDR 8.4e-11
+     mRNA processing                                             28/330 vs   9/844  OR  8.60  FDR 1.4e-07
+     mRNA binding                                                39/330 vs  27/844  OR  4.06  FDR 4.4e-06
+     DNA binding                                                 44/330 vs  34/844  OR  3.67  FDR 4.4e-06
+     nuclear speck                                               30/330 vs  19/844  OR  4.34  FDR 4.2e-05
+     RNA processing                                              14/330 vs   2/844  OR 18.65  FDR 4.7e-05
+     nucleoplasm                                                155/330 vs 268/844  OR  1.90  FDR 5.4e-05
+     intermediate filament organization                          10/330 vs   0/844  OR   inf  FDR 9.4e-05
+     double-stranded DNA binding                                 15/330 vs   5/844  OR  7.99  FDR 4.7e-04
+     mRNA splicing, via spliceosome                              34/330 vs  30/844  OR  3.12  FDR 5.4e-04
+     keratin filament                                            11/330 vs   2/844  OR 14.52  FDR 8.5e-04
+     regulation of alternative mRNA splicing, via spliceosome    12/330 vs   3/844  OR 10.58  FDR 9.0e-04
+     chromatin binding                                           21/330 vs  13/844  OR  4.34  FDR 9.0e-04
+     negative regulation of transcription by RNA polymerase II   27/330 vs  23/844  OR  3.18  FDR 1.5e-03
+     ribonucleoprotein complex                                   37/330 vs  39/844  OR  2.61  FDR 1.7e-03
+     RNA splicing                                                21/330 vs  16/844  OR  3.52  FDR 4.1e-03
+  enriched for D219 but not for D330: chromatin remodeling; nuclear matrix; actin binding; cytoplasmic stress granule; catalytic step 2 spliceosome
+  enriched for D330 but not for D219: RNA processing; chromatin; cornified envelope; nucleosome assembly; histone binding; cadherin binding; single-stranded DNA binding; negative regulation of mRNA splicing, via spliceosome; nuclear envelope; negative regulation of DNA-templated transcription; chromosome; ruffle
+  drivers outside the highly disordered class against the other proteins outside it: 2 significant terms; mitochondrion (OR 0.2, FDR 1.8e-02); DNA binding (OR 3.8, FDR 2.8e-02)
+
+=== Interaction network of all drivers (STRING v12.0, combined score >= 0.4) ===
+network  proteins_mapped  connected  edges  mean_degree  density  largest_component  clustering  n_hubs  manuscript_hubs_among_hubs
+   D219              216        208   2185       21.010    0.101                205       0.486      21                          21
+   D330              327        316   4297       27.196    0.086                316       0.452      32                          21
+hubs of the all-driver network (top decile by degree; * = not a hub of the submitted network; + = outside the highly disordered class): HNRNPA1 122, HNRNPC 102, SRSF1 102, HNRNPA2B1 94, HNRNPK*+ 94, HNRNPH1*+ 93, NPM1 93, DHX9*+ 91, YBX1 90, HNRNPU 89, SRSF3 86, G3BP1 84, HNRNPM 84, FUS 83, NCL 83, ILF3 82, RBMX 82, SYNCRIP*+ 80, ALYREF 79, KHDRBS1 79, HNRNPD 78, HNRNPR*+ 76, SRSF2 76, HNRNPL*+ 74, HNRNPDL 73, SNRNP70 72, PCBP2*+ 71, SFPQ 71, TRA2B* 70, RPS6* 68, SRSF6* 67, SRSF7* 67
+manuscript hubs: 21; still in the top decile of the all-driver network: 21; lost: none
+degree of the D219 proteins in the two networks: Spearman rho = 0.980
+
+edges inside each set compared with 2,000 random TNTome sets of the same size (and of the same degree profile):
+ set  proteins  edges_observed  random_mean  random_sd  z_random  random_sets_reaching  degree_matched_mean  degree_matched_sd  z_degree_matched  degree_matched_sets_reaching
+D219       216            2185       1490.1      174.9       4.0                     1               1180.0               42.3              23.7                             0
+D330       327            4297       3426.5      308.7       2.8                     6               2831.1               70.2              20.9                             0
+D111       111             433        391.6       69.6       0.6                   527                350.5               20.5               4.0                             1
+edges from each driver outside the highly disordered class to the D219 proteins: median 8 (mean 15.1); for non-driver proteins: median 4 (mean 9.9); Mann-Whitney p = 1.5e-05; as a share of own degree: 20.2% vs 11.5%
+
+communities of the all-driver network (Louvain, 25 seeds): modularity 0.411 +/- 0.001; 5 communities of 5 or more proteins
+ community  size  from_D219  from_D111  manuscript_hubs                     top_role          top_location                                                                  most_connected
+         1   117         67         50                0  Other cytosolic and nuclear          Cytoskeleton                       FN1, FLNA, MYH9, CD44, EZR, VIM, LMNA, SQSTM1, CTTN, FLNB
+         2    74         61         13               17 RNA-binding / RNA processing          Nucleus only HNRNPA1, HNRNPC, SRSF1, HNRNPA2B1, HNRNPK, HNRNPH1, DHX9, HNRNPU, SRSF3, HNRNPM
+         3    54         37         17                2  Other cytosolic and nuclear          Nucleus only              NPM1, NCL, TRIM28, PARP1, POLR2A, H2BC21, H2AX, POLR2C, PTMA, CBX3
+         4    45         28         17                0        Translation machinery             Cytoplasm            RPS6, SERBP1, RPSA, EIF4G1, EIF3G, RPS10, EIF4H, BTF3, RPLP2, RPL23A
+         5    26         18          8                2 RNA-binding / RNA processing Nucleus and cytoplasm            YBX1, G3BP1, UPF1, DDX3X, FXR1, STAU1, G3BP2, CAPRIN1, LARP1, UBAP2L
+edge table of the all-driver network written: 4297 edges

@@ -1,0 +1,5 @@
+group	n	rna_binding	pct_rna_binding
+TNT only	174	34	19.54022988505747
+TNT > vesicles	184	42	22.82608695652174
+TNT = vesicles	248	70	28.225806451612907
+Vesicles > TNT	102	21	20.588235294117645

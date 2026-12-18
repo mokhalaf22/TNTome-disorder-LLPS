@@ -1,0 +1,5 @@
+UniProt_ID,Error_Reason,Sequence_Length
+P63313,Timeout,44
+P06454,Timeout,111
+P62328,Timeout,44
+P49006,Timeout,195

@@ -1,0 +1,40 @@
+repeatability: 30 TNTome proteins scored again; identical to 0.001: 30; largest difference 0.0000; driver call changed for 0
+control proteins scored: 1197 of 1197 sampled; TNTome proteins with abundance and a score: 1078
+predicted drivers, unmatched: TNTome 27.1% (all scored TNTome proteins 28.1%) vs whole control, weighted by sampling fraction 42.5% (95% interval 38.9-46.5)
+   median pLLPS: TNTome 0.278; control (weighted) 0.482
+
+by whole-cell abundance stratum (1 = least abundant):
+ stratum  n_TNTome  drivers_TNTome  pct_TNTome  n_control  drivers_control  pct_control
+       1       108              40        37.0        400              184         46.0
+       2       108              37        34.3        200               79         39.5
+       3       107              36        33.6        200               60         30.0
+       4       108              38        35.2        154               28         18.2
+       5       107              34        31.8        127               21         16.5
+       6       108              20        18.5         57               11         19.3
+       7       108              26        24.1         30                5         16.7
+       8       108              28        25.9         19                3         15.8
+       9       108              16        14.8          8                1         12.5
+      10       108              17        15.7          2                0          0.0
+abundance-matched (Cochran-Mantel-Haenszel across strata): odds ratio for being a predicted driver, TNTome vs control = 1.18; chi-square 2.2, p = 1.39e-01
+   control driver share standardized to the TNTome abundance profile: 21.4% vs TNTome 27.1%
+
+within each disorder class (is LLPS propensity higher in the TNTome at equal disorder?):
+       disorder_class  n_TNTome  pct_drivers_TNTome  median_pLLPS_TNTome  n_control  pct_drivers_control  median_pLLPS_control  odds_ratio  fisher_p
+       Mostly Ordered       416               0.481                0.168        401                0.998                 0.159       0.479     0.443
+ Partially Disordered       281               9.964                0.288        346                9.827                 0.298       1.016     1.000
+Moderately Disordered       157              43.312                0.528        211               61.137                 0.687       0.486     0.001
+    Highly Disordered       224              86.607                0.989        239               94.142                 0.990       0.402     0.007
+   control share weighted to the whole control, by class: Mostly Ordered 1.6%; Partially Disordered 12.5%; Moderately Disordered 72.2%; Highly Disordered 95.5%
+
+adjusted comparisons (odds ratio for being a predicted driver, TNTome vs control; van Elteren on the pLLPS score, positive z = TNTome higher):
+                                             analysis  n_TNTome  n_control  pct_drivers_TNTome  CMH_odds_ratio  CMH_chi2  CMH_p  van_Elteren_z  van_Elteren_p
+                                abundance strata (10)      1078       1197             27.0872          1.1757    2.1857 0.1393         2.6390         0.0083
+strata with at least 20 scored control proteins (1-7)       754       1168             30.6366          1.1550    1.6501 0.1989         2.2308         0.0257
+          20 finer abundance strata (TNTome ventiles)      1078       1197             27.0872          1.1827    2.2963 0.1297         2.5090         0.0121
+                   abundance stratum x length tertile      1078       1197             27.0872          1.1977    2.5651 0.1092         3.0098         0.0026
+                   abundance stratum x disorder class      1078       1197             27.0872          0.9164    0.1694 0.6806         2.2389         0.0252
+                                  disorder class only      1078       1197             27.0872          0.5839   13.1946 0.0003        -1.6387         0.1013
+is the odds ratio the same in every abundance stratum? Woolf chi-square 20.0 on 9 df, p = 1.82e-02
+   strata 1-2 (below 29,000 copies): TNTome 35.6% of 216; odds ratio 0.74, p = 7.80e-02
+   strata 3-10: TNTome 24.9% of 862; odds ratio 1.65, p = 4.38e-04
+median length of the compared proteins: TNTome 346, control sample 420; Spearman pLLPS vs length in the control sample 0.37

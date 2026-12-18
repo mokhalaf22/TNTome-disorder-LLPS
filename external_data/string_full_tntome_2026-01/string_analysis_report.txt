@@ -1,0 +1,55 @@
+======================================================================
+STRING PROTEIN-PROTEIN INTERACTION NETWORK ANALYSIS
+======================================================================
+
+Analysis Date: 2026-01-21 23:21:07
+STRING version: 12.0
+Species: 9606
+Confidence threshold: 400
+
+MAPPING RESULTS
+----------------------------------------------------------------------
+Proteins queried: 1172
+Successfully mapped: 1172
+
+NETWORK STATISTICS
+----------------------------------------------------------------------
+Total interactions: 43731
+Proteins in network: 1165
+Mean degree: 75.54
+Median degree: 51.00
+Max degree: 456
+Hub proteins: 118
+
+FUNCTIONAL ENRICHMENT
+----------------------------------------------------------------------
+Significant terms (FDR<0.05): 3204
+
+Top 10 enriched terms:
+  - Digestive gland (FDR: 9.38e-312)
+  - Acetylation (FDR: 9.54e-299)
+  - Liver (FDR: 1.61e-277)
+  - Viscus (FDR: 1.48e-265)
+  - Endocrine gland (FDR: 3.13e-221)
+  - Gland (FDR: 3.05e-211)
+  - Extracellular exosome (FDR: 6.30e-199)
+  - Female reproductive system (FDR: 4.36e-186)
+  - Reproductive system (FDR: 2.80e-180)
+  - Urogenital system (FDR: 3.22e-179)
+
+OUTPUT FILES
+----------------------------------------------------------------------
+- string_id_mapping.tsv           - UniProt to STRING ID mapping
+- string_network_edges.tsv        - All protein-protein interactions
+- string_network_metrics.tsv      - Network metrics per protein
+- string_hub_proteins.tsv         - Hub proteins (top 10%)
+- string_enrichment_significant.tsv - Enriched functions
+- string_analysis_report.txt      - This report
+
+NEXT STEPS
+----------------------------------------------------------------------
+1. Use string_network_metrics.tsv in master analysis
+2. Analyze disorder vs network degree correlation
+3. Compare hub proteins with disordered proteins
+4. Visualize network using Cytoscape or similar
+5. Investigate enriched functional categories

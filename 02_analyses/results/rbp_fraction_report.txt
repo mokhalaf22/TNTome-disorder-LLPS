@@ -1,0 +1,18 @@
+=== Driver-network hubs ===
+hubs: 21; in the TNT/EVP comparison of the source study: 14; by group: TNT only 2; TNT > vesicles 8; TNT = vesicles 4; Vesicles > TNT 0
+   not in the comparison: ALYREF, HNRNPA1, HNRNPDL, HNRNPM, HNRNPU, SNRNP70, SRSF2
+   detected only in the TNT fraction: FUS, RBMX | on the constitutive TNT-only list (89 proteins): 0
+   preparations with the protein (of 12): hubs min 11, median 12; all TNTome proteins min 9, median 12
+   curated location (UniProt): {'Nucleus and cytoplasm': 15, 'Nucleus only': 6} | nucleus only: FUS, HNRNPC, HNRNPM, RBMX, SNRNP70, SRSF2
+   TNT abundance relative to whole-cell abundance: n = 21, median 1.62-fold of expected, Wilcoxon p = 0.055
+
+=== RNA-binding / RNA-processing class ===
+proteins: 281; curated location: {'Nucleus and cytoplasm': 111, 'Nucleus only': 78, 'Cytoplasm': 22, 'Cytoskeleton': 21, 'Mitochondrion': 15, 'ER / Golgi / endo-lysosomal': 11, 'Cell membrane / junction': 11, 'Secreted': 5, 'No curated location': 5, 'Other': 2}
+TNT abundance relative to whole-cell abundance: n = 267, median 0.97-fold of expected, Wilcoxon p = 0.087
+         group   n  rna_binding  pct_rna_binding
+      TNT only 174           34             19.5
+TNT > vesicles 184           42             22.8
+TNT = vesicles 248           70             28.2
+Vesicles > TNT 102           21             20.6
+RNA-binding proteins in the comparison: 167 of 708; chi-square across the four groups p = 0.164; Cochran-Armitage trend p = 0.276
+on the constitutive TNT-only list: 11 of 89

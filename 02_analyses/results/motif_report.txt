@@ -1,0 +1,53 @@
+=== ELM server output for the 15 most disordered proteins ===
+instances: 1647 | distinct motif classes: 129 | by type: {'MOD': 600, 'LIG': 575, 'DOC': 199, 'CLV': 153, 'TRG': 103, 'DEG': 17}
+ELM flags set to True: {'is_annotated': 1, 'is_phiblastmatch': 0, 'is_filtered': 347, 'phiblast': 0, 'topodomfilter': 0, 'taxonfilter': 347, 'structure': 0}
+    Gene  Length  PPIDR  motif_instances  instances_after_taxon_filter  distinct_classes  instances_per_100_residues  classes_per_100_residues  residues_covered_pct  mean_depth_on_covered  instances_overlapping_another_pct  instances_fully_in_disorder_pct  experimentally_annotated
+MARCKSL1     195  100.0               98                            90                36                        50.3                      18.5                  81.5                    4.2                              100.0                            100.0                         0
+    JPT1     154  100.0               67                            54                32                        43.5                      20.8                  83.1                    3.3                              100.0                            100.0                         0
+  AKAP12    1782   97.3              774                           618                89                        43.4                       5.0                  81.6                    3.5                               98.4                             97.5                         0
+    TPM1     248   99.6              102                            71                39                        41.1                      15.7                  83.5                    3.1                               98.0                             90.2                         0
+ CCDC124     223  100.0               90                            68                43                        40.4                      19.3                  74.9                    3.2                               98.9                            100.0                         0
+    CDV3     258  100.0              100                            75                41                        38.8                      15.9                  77.5                    3.2                               97.0                            100.0                         0
+    TPM2     284   98.2              110                            78                35                        38.7                      12.3                  84.5                    2.9                               97.3                             82.7                         0
+   STMN1     149  100.0               53                            43                33                        35.6                      22.1                  81.2                    2.7                               94.3                            100.0                         0
+   HMGB2     209   97.6               73                            61                38                        34.9                      18.2                  78.9                    2.7                               95.9                             95.9                         0
+    JPT2     190  100.0               60                            47                31                        31.6                      16.3                  73.7                    2.5                               96.7                            100.0                         0
+   RPL29     159  100.0               49                            41                27                        30.8                      17.0                  78.0                    2.5                              100.0                            100.0                         0
+    PTMS     102  100.0               30                            20                17                        29.4                      16.7                  63.7                    2.8                               96.7                            100.0                         0
+  TMSB10      44  100.0               10                             7                 9                        22.7                      20.5                  65.9                    2.3                              100.0                            100.0                         0
+  TMSB4X      44  100.0                9                             7                 8                        20.5                      18.2                  81.8                    1.9                              100.0                            100.0                         1
+    PTMA     111  100.0               22                            20                19                        19.8                      17.1                  58.6                    2.2                               86.4                            100.0                         0
+instances vs length: Spearman rho = 0.96 (p = 8.3e-09); linear fit explains R2 = 0.997 of the variance
+density vs length: Spearman rho = 0.68 (p = 0.00); density range 19.8-50.3 per 100 residues; AKAP12 rank by density: 3 of 15
+distinct classes per protein: 8-89; AKAP12 89 classes for 774 instances
+type totals: {'n_CLV': 153, 'n_DEG': 17, 'n_DOC': 199, 'n_LIG': 575, 'n_MOD': 600, 'n_TRG': 103} | AKAP12: {'n_CLV': 53, 'n_DEG': 5, 'n_DOC': 83, 'n_LIG': 273, 'n_MOD': 325, 'n_TRG': 35}
+
+=== Regular-expression scan with 353 ELM classes (all taxa, no filters) and shuffled controls ===
+    Gene  Length  ELM_server_instances  regex_matches  regex_matches_classes_reported_by_server  shuffled_mean  shuffled_sd  observed_over_shuffled     z  empirical_p
+MARCKSL1     195                    98             80                                        80          56.50         6.29                    1.42  3.74         0.00
+    CDV3     258                   100             80                                        80          70.62         8.20                    1.13  1.14         0.13
+  AKAP12    1782                   774            609                                       609         551.84        23.42                    1.10  2.44         0.01
+ CCDC124     223                    90             78                                        78          71.67         9.03                    1.09  0.70         0.23
+    JPT1     154                    67             57                                        57          53.72         7.75                    1.06  0.42         0.31
+    PTMS     102                    30             23                                        23          21.80         4.23                    1.06  0.28         0.45
+    TPM1     248                   102             82                                        82          77.84         9.96                    1.05  0.42         0.36
+   STMN1     149                    53             49                                        49          46.94         7.75                    1.04  0.27         0.42
+    TPM2     284                   110             84                                        84          82.13         8.93                    1.02  0.21         0.47
+    PTMA     111                    22             20                                        20          19.90         3.92                    1.00  0.02         0.56
+   HMGB2     209                    73             63                                        63          63.30         8.46                    1.00 -0.04         0.48
+    JPT2     190                    60             49                                        49          62.46         8.19                    0.78 -1.64         0.94
+   RPL29     159                    49             41                                        41          56.70         7.65                    0.72 -2.05         0.98
+  TMSB10      44                    10              9                                         9          14.77         3.89                    0.61 -1.48         0.95
+  TMSB4X      44                     9              8                                         8          13.65         3.49                    0.59 -1.62         0.98
+server count vs own scan across the 15 proteins: Pearson r = 1.000
+pooled over the 15 proteins: observed 1332 matches, shuffled expectation 1264; ratio 1.05; proteins with more matches than 95% of their shuffles: 2 of 15
+
+all TNTome proteins, raw regular-expression matches per 100 residues:
+                           n  median_density  median_shuffled_density  median_ratio
+Disorder_Classification                                                            
+Mostly Ordered           443           31.84                    31.97          1.00
+Partially Disordered     304           32.53                    31.98          1.01
+Moderately Disordered    174           33.02                    32.49          1.02
+Highly Disordered        255           32.35                    31.70          1.02
+density vs PPIDR: Spearman rho = 0.061; shuffled density vs PPIDR: rho = 0.005; observed/shuffled ratio vs PPIDR: rho = 0.081 (p = 5.4e-03)
+the 15 proteins: median density 30.1 vs 31.8 for mostly ordered proteins and 32.3 for the whole TNTome; percentile of AKAP12 density within the TNTome: 64

@@ -1,0 +1,16 @@
+grouping	group	n_scored	drivers_all	pct_drivers_all	drivers_in_HD_class	drivers_outside_HD_class	median_pLLPS	median_PPIDR
+Localization_primary	Cell membrane / junction	111	23	20.72072072072072	8	15	0.2589	14.548802946593002
+Localization_primary	Cytoplasm	238	45	18.907563025210084	27	18	0.226	13.249107309308364
+Localization_primary	Cytoskeleton	95	38	40.0	26	12	0.3019	23.822714681440445
+Localization_primary	ER / Golgi / endo-lysosomal	85	13	15.294117647058824	11	2	0.2572	11.76470588235294
+Localization_primary	Mitochondrion	65	1	1.5384615384615385	0	1	0.1908	3.103448275862069
+Localization_primary	No curated location	104	26	25.0	14	12	0.2931	15.87581864891269
+Localization_primary	Nucleus and cytoplasm	302	101	33.443708609271525	71	30	0.32245	21.794141709042492
+Localization_primary	Nucleus only	136	73	53.67647058823529	56	17	0.6253	46.58330398027475
+Localization_primary	Other	6	2	33.33333333333333	0	2	0.3185	20.495014245014247
+Localization_primary	Secreted	32	8	25.0	6	2	0.17835	8.216043307086615
+Role_class	Organelle (mitochondrion, ER, Golgi, endo-lysosomal)	113	10	8.849557522123893	9	1	0.2221	7.183364839319471
+Role_class	Other cytosolic and nuclear	408	91	22.30392156862745	56	35	0.2233	12.665617071523172
+Role_class	RNA-binding / RNA processing	280	123	43.92857142857143	92	31	0.4961	30.858127750154882
+Role_class	Structural: membrane, adhesion, cytoskeleton	170	45	26.47058823529412	27	18	0.27649999999999997	15.14561339643247
+Role_class	Translation machinery	203	61	30.049261083743843	35	26	0.2997	26.64233576642336

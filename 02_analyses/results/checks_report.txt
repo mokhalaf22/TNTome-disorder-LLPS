@@ -1,0 +1,96 @@
+=== Disorder class versus CH-CDF quadrant ===
+CH_CDF_Quadrant          Q1_Disordered  Q2_Mixed  Q3_Ordered  Q4_Unusual
+Disorder_Classification                                                 
+Mostly Ordered                       3        23         412           5
+Partially Disordered                18        57         213          16
+Moderately Disordered               47        95          23           9
+Highly Disordered                  173        78           3           1
+chi-square = 890.4, df = 9, p = 7.2e-186; Cramer V = 0.50
+row percentages:
+CH_CDF_Quadrant          Q1_Disordered  Q2_Mixed  Q3_Ordered  Q4_Unusual
+Disorder_Classification                                                 
+Mostly Ordered                     0.7       5.2        93.0         1.1
+Partially Disordered               5.9      18.8        70.1         5.3
+Moderately Disordered             27.0      54.6        13.2         5.2
+Highly Disordered                 67.8      30.6         1.2         0.4
+quadrant definitions in the data: Q1_Disordered: dCDF < 0, dCH >= 0, n = 241; Q2_Mixed: dCDF < 0, dCH < 0, n = 253; Q3_Ordered: dCDF >= 0, dCH < 0, n = 651; Q4_Unusual: dCDF >= 0, dCH >= 0, n = 31
+mostly ordered proteins predicted compact and ordered by both CH and CDF: 412 of 443; highly disordered proteins with dCDF < 0: 251 of 255
+PPIDR vs dCDF: Spearman rho = -0.831; PPIDR vs dCH: rho = 0.754
+agreement of binary divisions (share of proteins classified alike, Cohen kappa):
+   disordered by CDF (Q1 or Q2) versus PPIDR >= 30%: n = 494 and 429; agreement 88.4%, kappa = 0.76
+   disordered by CDF (Q1 or Q2) versus PPIDR >= 50%: n = 494 and 255; agreement 79.0%, kappa = 0.54
+   disordered by CDF (Q1 or Q2) versus PPIDR >= 10%: n = 494 and 733; agreement 75.3%, kappa = 0.52
+   Q1 versus highly disordered: n = 241 and 255; agreement 87.2%, kappa = 0.62
+   Q3 versus PPIDR < 30%: n = 651 and 747; agreement 87.4%, kappa = 0.74
+highly disordered proteins in Q1 or Q2: 251 of 255; Q3 proteins with PPIDR < 30%: 625 of 651
+median PPIDR by quadrant: {'Q1_Disordered': 64.2, 'Q2_Mixed': 39.7, 'Q3_Ordered': 5.8, 'Q4_Unusual': 26.6}; Kruskal-Wallis p = 6.4e-153
+PPIDR vs dCDF: rho = -0.83, p = 2.0e-301; PPIDR vs dCH: rho = 0.75, p = 9.9e-217
+
+=== Class distribution by predictor ===
+predictor    n  mean_PPIDR  median_PPIDR  Mostly Ordered  Partially Disordered  Moderately Disordered  Highly Disordered  pct_highly_disordered  pct_mostly_ordered  spearman_with_MDP
+      MDP 1176       27.59         17.62             443                   304                    174                255                  21.68               37.67               1.00
+    VSL2B 1176       41.98         34.83              30                   471                    289                386                  32.82                2.55               0.91
+     VLXT 1176       36.96         32.81              63                   449                    363                301                  25.60                5.36               0.83
+      VL3 1176       35.44         28.80             282                   327                    225                342                  29.08               23.98               0.91
+ IUPred_S 1176       20.83         13.79             471                   411                    171                123                  10.46               40.05               0.91
+ IUPred_L 1176       22.99         12.65             542                   293                    150                191                  16.24               46.09               0.92
+PONDR_FIT 1176       29.72         20.75             295                   435                    189                257                  21.85               25.09               0.92
+proteins called highly disordered by all six individual predictors: 119; by at least four: 235; by none: 751
+
+=== RIDAO consensus versus D2P2 over the whole TNTome ===
+proteins found in D2P2: 1145 of 1177; compared: 1144; Pearson r = 0.962; Spearman rho = 0.949; mean absolute difference = 4.83 points; same class: 80.7%
+restricted to the highly disordered set (as in the manuscript): n = 246, Pearson r = 0.829
+
+=== Entry redundancy ===
+entries 1177; distinct genes 1171; entries without a gene name 0; unreviewed (TrEMBL) entries 11
+ Gene UniProt_ID  Length  PPIDR_MDP Disorder_Classification  pLLPS  Is_TrEMBL_entry
+CAPZB     B1AK88     301       9.63          Mostly Ordered   0.47             True
+CAPZB     P47756     272      26.84    Partially Disordered   0.39            False
+EEF1D     P29692     281      47.69   Moderately Disordered   0.92            False
+EEF1D     E9PL71     187      79.68       Highly Disordered   0.99             True
+EEF1D     E9PK06     139      68.35       Highly Disordered   0.98             True
+HLA-A     Q53Z42     365      11.23    Partially Disordered   0.36             True
+HLA-A     Q9GJ45     326      10.43    Partially Disordered   0.32             True
+PDIA3     P30101     505       5.94          Mostly Ordered   0.19            False
+PDIA3     H7BZJ3     147       0.68          Mostly Ordered   0.14             True
+ TPM1     H7BYY1     248      99.60       Highly Disordered   0.78             True
+ TPM1     P09493     284      90.49       Highly Disordered   0.89            False
+one entry per gene (reviewed entry preferred): n = 1171; classes [441, 303, 174, 252] = [np.float64(37.7), np.float64(25.9), np.float64(14.9), np.float64(21.5)] %; drivers among scored highly disordered: 216 of 250
+
+=== Abundance in the TNT fraction versus the whole U2OS cell (Beck et al. 2011 copy numbers) ===
+U2OS proteins with a copy number: 7309; in the TNTome: 1080
+share of U2OS proteins found in the TNTome, by whole-cell abundance decile (1 = least abundant):
+          n  in_TNTome  median_copies  pct_in_TNTome
+decile                                              
+1       731          9          500.0            1.2
+2       731          3          500.0            0.4
+3       731          4          500.0            0.5
+4       731          6          855.6            0.8
+5       731         21         2014.1            2.9
+6       730         30         4549.0            4.1
+7       731         55        10119.1            7.5
+8       731        120        23012.2           16.4
+9       731        249        61192.9           34.1
+10      731        583       327876.0           79.8
+median copies per cell: TNTome proteins 137880; other U2OS proteins 1714; Mann-Whitney p = 0.0e+00
+TNT iBAQ vs whole-cell copies (n = 1080): Spearman rho = 0.615; log-log slope = 0.56, R2 = 0.39
+TNT abundance relative to what whole-cell abundance predicts (residual of the log-log fit; above 0 = over-represented in the TNT fraction):
+                                               group   n  median_cell_copies  median_residual_log10  fold_vs_expected  pct_above_expected  wilcoxon_p
+Organelle (mitochondrion, ER, Golgi, endo-lysosomal) 110           57673.683                 -0.036             0.921              47.273       0.453
+                         Other cytosolic and nuclear 364          144528.628                 -0.171             0.675              38.736       0.000
+                        RNA-binding / RNA processing 267          160291.429                 -0.013             0.970              48.689       0.087
+        Structural: membrane, adhesion, cytoskeleton 143           44472.714                 -0.060             0.871              46.154       0.821
+                               Translation machinery 196          278254.011                  0.334             2.160              62.755       0.000
+                                   Predicted drivers 194           75195.361                 -0.043             0.905              47.423       0.606
+                                 Driver-network hubs  21          367869.388                  0.209             1.620              61.905       0.055
+                                   Highly disordered 225           77657.484                  0.045             1.108              52.889       0.208
+                                      Mostly ordered 416          174799.367                 -0.092             0.809              43.750       0.014
+hubs: NCL 7.8x, SRSF2 7.4x, SRSF3 6.5x, HNRNPD 6.0x, HNRNPDL 5.4x, YBX1 5.0x, NPM1 4.5x, FUS 3.9x, HNRNPC 3.4x, HNRNPA2B1 2.3x, G3BP1 1.6x, HNRNPA1 1.3x, ILF3 1.2x, SFPQ 1.0x, HNRNPU 0.9x, SNRNP70 0.7x, SRSF1 0.6x, KHDRBS1 0.5x, RBMX 0.4x, HNRNPM 0.3x, ALYREF 0.2x
+
+=== Detection across the 12 preparations ===
+   all: n = 1177; detected in all 12: 52.3%; median abundance percentile 50
+   predicted drivers: n = 219; detected in all 12: 59.4%; median abundance percentile 46
+   other proteins: n = 958; detected in all 12: 50.6%; median abundance percentile 51
+   driver-network hubs: n = 21; detected in all 12: 90.5%; median abundance percentile 76
+   highly disordered: n = 255; detected in all 12: 61.2%; median abundance percentile 51
+   mostly ordered: n = 443; detected in all 12: 47.0%; median abundance percentile 51

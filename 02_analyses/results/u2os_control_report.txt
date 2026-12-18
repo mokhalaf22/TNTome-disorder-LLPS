@@ -1,0 +1,73 @@
+TNTome proteins with RIDAO scores: 1176; of these quantified in whole U2OS cells by Beck et al.: 1079
+control (U2OS proteins not in the TNTome) with RIDAO scores: 6182 of 6229 in the copy-number table
+median length: TNTome 349, control 505; median copies per cell: TNTome 138,071, control 1,714
+
+abundance strata = deciles of whole-cell copy number among TNTome proteins (1 = least abundant):
+         n_TNTome  n_control  median_copies_TNTome  median_copies_control  pct_HD_TNTome  pct_HD_control  pct_MO_TNTome  pct_MO_control  median_ppidr_TNTome  median_ppidr_control
+stratum                                                                                                                                                                           
+1             108       4749                4205.1                  717.7           25.9            25.9           34.3            25.1                 18.1                  26.9
+2             108        688               19992.2                18272.5           27.8            22.5           36.1            31.0                 21.6                  23.3
+3             108        348               40907.5                39872.6           28.7            18.1           32.4            35.6                 22.4                  18.6
+4             108        154               67671.7                67137.8           25.9            11.7           36.1            46.8                 21.9                  10.9
+5             107        127              111702.4               105037.6           27.1            13.4           31.8            46.5                 24.8                  10.8
+6             108         57              172336.5               178670.3           11.1            12.3           43.5            43.9                 14.9                  10.9
+7             108         30              272755.7               264372.3           21.3            10.0           44.4            53.3                 14.7                   7.5
+8             108         19              429632.1               392290.1           19.4            15.8           29.6            42.1                 20.0                  16.5
+9             108          8              801021.0               731773.6           13.0            12.5           43.5            62.5                 12.8                   4.7
+10            108          2             2411758.6              8462955.8            8.3             0.0           53.7            50.0                  9.4                  20.7
+
+MDP consensus, matched on whole-cell abundance (1079 TNTome proteins; control resampled 5,000 times with the same abundance profile):
+   highly disordered: TNTome 20.9% vs matched control 14.2% (95% interval 12.1-16.3); share of resamples at or above the TNTome value 0.0000
+   mostly ordered:    TNTome 38.6% vs 43.7% (40.8-46.6)
+   mean PPIDR:        TNTome 26.8 vs 23.0 (21.6-24.4); median 17.1 vs 14.0 (11.7-16.5)
+   Cochran-Mantel-Haenszel across abundance strata: highly disordered odds ratio 1.51 (chi-square 13.8, p = 2.03e-04); mostly ordered odds ratio 0.92 (p = 4.13e-01)
+   van Elteren stratified rank test on PPIDR: z = 1.99, p = 4.70e-02 (positive z = TNTome more disordered)
+   matched on abundance and length tertile: highly disordered odds ratio 1.55 (p = 8.58e-05); mostly ordered odds ratio 0.90 (p = 3.09e-01); van Elteren z = 2.21, p = 2.69e-02
+
+by predictor (percent highly disordered; CMH = abundance-stratified odds ratio for being highly disordered):
+predictor  unmatched_pct_HD_TNTome  unmatched_pct_HD_control  unmatched_HD_odds_ratio  unmatched_HD_p  matched_pct_HD_TNTome  matched_pct_HD_control  CMH_HD_odds_ratio  CMH_HD_p  CMH_MO_odds_ratio  CMH_MO_p  van_Elteren_z  van_Elteren_p
+      MDP                  21.6837                   24.1993                   0.8673          0.0671                20.8526                 14.2186             1.5104    0.0002             0.9226    0.4125         1.9864         0.0470
+    VSL2B                  32.8231                   38.2239                   0.7897          0.0004                31.7887                 27.8929             1.3120    0.0056             0.4929    0.0190         3.9040         0.0001
+     VLXT                  25.5952                   25.2831                   1.0166          0.8263                24.4671                 15.1028             1.6180    0.0000             1.2005    0.4136         4.1689         0.0000
+      VL3                  29.0816                   32.4976                   0.8518          0.0222                27.8962                 21.9456             1.4189    0.0007             0.9029    0.3573         3.6877         0.0002
+ IUPred_S                  10.4592                   10.4820                   0.9976          1.0000                10.1946                  6.2490             1.7736    0.0001             1.0397    0.7059         1.6009         0.1094
+ IUPred_L                  16.2415                   18.0686                   0.8793          0.1452                16.1260                  9.5687             1.6309    0.0001             0.8978    0.2544         2.8729         0.0041
+PONDR_FIT                  21.8537                   21.4008                   1.0271          0.7275                21.0380                 10.9194             1.6945    0.0000             1.1783    0.1264         1.6947         0.0901
+
+sensitivity of the abundance-matched result (MDP consensus, highly disordered):
+                                                                analysis  n_TNTome  n_control  pct_HD_TNTome  pct_HD_control      lo      hi  odds_ratio      p
+                   strata with at least 20 control proteins (strata 1-7)       755       6153        23.9735         16.2715 13.7748 18.9404      1.5210 0.0002
+                  common abundance range only (>= 500 copies), 20 strata      1079       6182        20.8526             NaN     NaN     NaN      1.5275 0.0001
+caliper matching, control within 0.1 log10 copies of each TNTome protein      1015       6182        21.9704         16.3995 14.1872 18.6207         NaN 0.0000
+                     TNTome without ribosomal and mitochondrial proteins       852       6182        23.3568             NaN     NaN     NaN      1.7182 0.0000
+                              TNTome without unreviewed (TrEMBL) entries      1079       6182        20.8526             NaN     NaN     NaN      1.5104 0.0002
+                    TNTome proteins detected in all 12 preparations only       553       6182        24.7740             NaN     NaN     NaN      2.5556 0.0000
+                                             PPIDR >= 30% instead of 50%      1079       6182        35.4032         44.3546     NaN     NaN      1.2048 0.0517
+                                             PPIDR >= 40% instead of 50%      1079       6182        28.1742         33.2902     NaN     NaN      1.3309 0.0050
+                                             PPIDR >= 60% instead of 50%      1079       6182        15.1066         16.7745     NaN     NaN      1.6817 0.0000
+                                             PPIDR >= 70% instead of 50%      1079       6182         9.9166         10.8379     NaN     NaN      1.7054 0.0001
+   (pct_HD_control is the matched estimate where a resampling was done, the unmatched share for the threshold rows, empty otherwise; odds_ratio and p are Cochran-Mantel-Haenszel, or the resampling p for the caliper row)
+
+CH-CDF quadrants (unmatched), chi-square = 48.7, p = 1.49e-10:
+set              TNTome  control  TNTome_pct  control_pct
+CH_CDF_Quadrant                                          
+Q1_Disordered       241      911        20.5         14.7
+Q2_Mixed            253     1698        21.5         27.5
+Q3_Ordered          651     3499        55.4         56.6
+Q4_Unusual           31       74         2.6          1.2
+                                 feature  pct_TNTome  pct_control_unmatched  abundance_stratified_odds_ratio  CMH_p
+              CH-CDF disordered quadrant     19.7405                14.7363                           1.5994 0.0001
+                 CH-CDF ordered quadrant     56.3485                56.5998                           0.6839 0.0000
+disordered region of 30 residues or more     52.6413                68.9906                           1.0779 0.4343
+disordered region of 50 residues or more     39.7590                56.7292                           1.1059 0.2915
+
+disorder vs whole-cell abundance over all 7261 quantified U2OS proteins: Spearman rho = -0.128, p = 9.0e-28
+   highly disordered share by abundance decile of the whole proteome (low to high): 27.9, 23.0, 28.7, 23.8, 26.7, 25.9, 24.2, 23.3, 18.6, 14.9
+   TNTome share of each decile: 2.2, 0.0, 0.0, 0.8, 2.9, 4.1, 7.7, 16.5, 34.2, 80.2
+
+summary (MDP consensus):
+                                                                               comparison  n_TNTome  n_control  median_TNTome  median_control  TNTome_pct_Highly Disordered  control_pct_Highly Disordered  TNTome_pct_Mostly Ordered  control_pct_Mostly Ordered  chi2_p  HD_odds_ratio  HD_fisher_p  mannwhitney_p
+                               All TNTome vs U2OS proteins outside the TNTome (unmatched)      1176       6182        17.6194         24.5164                       21.6837                        24.1993                    37.6701                     27.7742     0.0         0.8673       0.0671          0.000
+TNTome proteins quantified in whole cells vs U2OS proteins outside the TNTome (unmatched)      1079       6182        17.1151         24.5164                       20.8526                        24.1993                    38.5542                     27.7742     0.0         0.8253       0.0179          0.000
+                   All TNTome vs whole quantified U2OS proteome (TNTome members included)      1176       7261        17.6194         23.5465                       21.6837                        23.7020                    37.6701                     29.3761     0.0         0.8913       0.1376          0.000
+                                          TNTome vs abundance-matched control (resampled)      1079       6182        17.1151         14.0163                       20.8526                        14.2186                    38.5542                     43.6829     NaN         1.5104       0.0002          0.047

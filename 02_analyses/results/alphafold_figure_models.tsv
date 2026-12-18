@@ -1,0 +1,9 @@
+figure	gene	model_file	residues	mean_pLDDT
+alphafold_disordered	PTMA	P06454_alphafold.pdb	111	58.38
+alphafold_disordered	MARCKSL1	P49006_alphafold.pdb	195	54.87
+alphafold_disordered	AKAP12	Q02952_alphafold.pdb	1782	40.61
+alphafold_disordered	HMGB2	P26583_alphafold.pdb	209	77.58
+alphafold_ordered	CD81	P60033_ordered_alphafold.pdb	236	87.35
+alphafold_ordered	ACAT1	P24752_ordered_alphafold.pdb	427	95.35
+alphafold_ordered	PRDX5	P30044_ordered_alphafold.pdb	214	85.32
+alphafold_ordered	GGH	Q92820_ordered_alphafold.pdb	318	93.26

@@ -51,9 +51,9 @@ caliper matching, control within 0.1 log10 copies of each TNTome protein      10
 CH-CDF quadrants (unmatched), chi-square = 48.7, p = 1.49e-10:
 set              TNTome  control  TNTome_pct  control_pct
 CH_CDF_Quadrant                                          
-Q1_Disordered       241      911        20.5         14.7
+Q1_Ordered          651     3499        55.4         56.6
 Q2_Mixed            253     1698        21.5         27.5
-Q3_Ordered          651     3499        55.4         56.6
+Q3_Disordered       241      911        20.5         14.7
 Q4_Unusual           31       74         2.6          1.2
                                  feature  pct_TNTome  pct_control_unmatched  abundance_stratified_odds_ratio  CMH_p
               CH-CDF disordered quadrant     19.7405                14.7363                           1.5994 0.0001

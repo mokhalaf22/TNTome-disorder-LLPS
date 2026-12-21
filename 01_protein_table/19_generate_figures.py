@@ -114,7 +114,7 @@ def fig_disorder_extremes():
 
     # 30% threshold — line across bars, label lifted ABOVE the top bar (no interference)
     axA.axvline(30, color='#555555', ls='--', lw=1.0, alpha=0.85, zorder=4)
-    axA.text(30, n + 0.8, '30% disorder threshold', fontsize=8, color='#555555',
+    axA.text(30, n + 0.8, '30%', fontsize=8, color='#555555',
              ha='center', va='bottom', style='italic', zorder=5)
 
     # % value beside each bar
@@ -151,13 +151,33 @@ def fig_disorder_extremes():
     v = allp.dropna(subset=['dCH', 'dCDF'])
     axB.set_axisbelow(True); axB.grid(True, color='#EEEEEE', lw=0.7, zorder=0)
     axB.axhline(0, color='#333333', lw=0.9, zorder=1); axB.axvline(0, color='#333333', lw=0.9, zorder=1)
-    for _, r in v.iterrows():
-        axB.text(r['dCDF'], r['dCH'], str(int(r['Num'])), color=r['Color'],
-                 fontsize=9.2, fontweight='bold', fontfamily=FONT,   # match Panel A names
-                 ha='center', va='center', zorder=4)
     # extra head/foot room so the guide labels clear the numbers
     axB.set_xlim(v['dCDF'].min()-0.06, v['dCDF'].max()+0.06)
     axB.set_ylim(v['dCH'].min()-0.16, v['dCH'].max()+0.16)
+    # numbers that would overlap are pushed apart (in screen units); a moved number gets a dot at the true position
+    # and a thin leader line to it
+    fig.canvas.draw()
+    pts = axB.transData.transform(v[['dCDF', 'dCH']].to_numpy(float))
+    lab = pts.copy(); gap = 13.0 * fig.dpi / 72          # minimum distance between label centres (13 pt)
+    for _ in range(400):
+        moved = False
+        for i in range(len(lab)):
+            for j in range(i + 1, len(lab)):
+                d = lab[j] - lab[i]; dist = np.hypot(*d)
+                if dist < gap:
+                    u = d / dist if dist > 1e-9 else np.array([0.0, 1.0])
+                    lab[i] -= u * (gap - dist) / 2; lab[j] += u * (gap - dist) / 2; moved = True
+        if not moved:
+            break
+    labd = axB.transData.inverted().transform(lab)
+    for (_, r), (x0, y0), (x1, y1), q0, q1 in zip(v.iterrows(), v[['dCDF', 'dCH']].to_numpy(float), labd, pts, lab):
+        if np.hypot(*(q1 - q0)) > 1.0:
+            axB.plot([x0], [y0], 'o', ms=2.2, color=r['Color'], zorder=3)
+            axB.plot([x0, x1], [y0, y1], '-', lw=0.5, color=r['Color'], alpha=0.8, zorder=3)
+        axB.text(x1, y1, str(int(r['Num'])), color=r['Color'],
+                 fontsize=9.2, fontweight='bold', fontfamily=FONT,   # match Panel A names
+                 ha='center', va='center', zorder=4,
+                 bbox=dict(boxstyle='circle,pad=0.08', fc='white', ec='none', alpha=0.85))
     axB.text(0.02, 0.99, 'more disordered', transform=axB.transAxes, fontsize=8.5,
              color=C_HIGH, ha='left', va='top', style='italic', fontfamily=FONT, alpha=0.9)
     axB.text(0.98, 0.01, 'more ordered', transform=axB.transAxes, fontsize=8.5,
@@ -235,9 +255,9 @@ def fig_ch_cdf_plot():
     qc = v['CH_CDF_Quadrant'].value_counts()
     def lab(q): return f"{qc.get(q,0)} ({qc.get(q,0)/n*100:.1f}%)"
     bb = dict(boxstyle='round,pad=0.3', fc='white', alpha=0.8, ec='#999999')
-    ax.text(-0.35, 0.45, f"Q1 Disordered\n{lab('Q1_Disordered')}", ha='center', fontsize=8.5, fontweight='bold', color=C_HIGH, bbox=bb)
+    ax.text(-0.35, 0.45, f"Q3 Disordered\n{lab('Q3_Disordered')}", ha='center', fontsize=8.5, fontweight='bold', color=C_HIGH, bbox=bb)
     ax.text(-0.35,-0.42, f"Q2 Mixed\n{lab('Q2_Mixed')}", ha='center', fontsize=8.5, fontweight='bold', color=C_PARTIAL, bbox=bb)
-    ax.text( 0.30,-0.42, f"Q3 Ordered\n{lab('Q3_Ordered')}", ha='center', fontsize=8.5, fontweight='bold', color=C_MOSTLY, bbox=bb)
+    ax.text( 0.30,-0.42, f"Q1 Ordered\n{lab('Q1_Ordered')}", ha='center', fontsize=8.5, fontweight='bold', color=C_MOSTLY, bbox=bb)
     ax.text( 0.30, 0.45, f"Q4 Unusual\n{lab('Q4_Unusual')}", ha='center', fontsize=8.5, fontweight='bold', color='#6A1B9A', bbox=bb)
     ax.set_xlabel('dCDF (distance from CDF boundary)'); ax.set_ylabel('dCH (distance from CH boundary)')
     ax.legend(handles=[Line2D([0],[0], marker='o', color='w', markerfacecolor=CLASS_COLORS[c],

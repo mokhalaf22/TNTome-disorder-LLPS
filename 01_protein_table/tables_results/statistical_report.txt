@@ -82,9 +82,9 @@ TNTome INTRINSIC DISORDER & LLPS — STATISTICAL ANALYSIS REPORT
 
 8. CH-CDF QUADRANT DISTRIBUTION
 ----------------------------------------
-  Q1_Disordered           241  ( 20.5%)
+  Q1_Ordered              651  ( 55.4%)
   Q2_Mixed                253  ( 21.5%)
-  Q3_Ordered              651  ( 55.4%)
+  Q3_Disordered           241  ( 20.5%)
   Q4_Unusual               31  (  2.6%)
 
 9. TOP ENRICHED FUNCTIONAL TERMS (LLPS DRIVERS, FDR < 0.05)

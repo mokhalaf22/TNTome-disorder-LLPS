@@ -1,11 +1,11 @@
 
 === Tropomyosin entries of the TNTome: percentage of disordered residues by predictor ===
 Gene UniProt_ID  Is_TrEMBL_entry  Length Disorder_Classification CH_CDF_Quadrant  pLLPS  coiled_coil_pct  PPIDR_MDP  PPIDR_VSL2B  PPIDR_VL3  PPIDR_PONDR_FIT  PPIDR_VLXT  PPIDR_IUPred_L  PPIDR_IUPred_S
-TPM3 A0A087WWU8             True     227       Highly Disordered   Q1_Disordered    0.3             89.4       91.6        100.0      100.0             86.3        71.4            33.0            11.5
-TPM2     Q5TCU3             True     284       Highly Disordered   Q1_Disordered    0.7              0.0       98.2        100.0      100.0             91.9        63.7            60.6            27.8
-TPM4     P67936            False     248       Highly Disordered   Q1_Disordered    0.9             99.6       94.8         99.2      100.0             90.7        64.9            50.0            23.0
-TPM1     H7BYY1             True     248       Highly Disordered   Q1_Disordered    0.8              0.0       99.6        100.0      100.0             94.0        72.2            52.8            22.2
-TPM1     P09493            False     284       Highly Disordered   Q1_Disordered    0.9            100.0       90.5         99.6       99.3             84.5        60.6            46.8            18.3
+TPM3 A0A087WWU8             True     227       Highly Disordered   Q3_Disordered    0.3             89.4       91.6        100.0      100.0             86.3        71.4            33.0            11.5
+TPM2     Q5TCU3             True     284       Highly Disordered   Q3_Disordered    0.7              0.0       98.2        100.0      100.0             91.9        63.7            60.6            27.8
+TPM4     P67936            False     248       Highly Disordered   Q3_Disordered    0.9             99.6       94.8         99.2      100.0             90.7        64.9            50.0            23.0
+TPM1     H7BYY1             True     248       Highly Disordered   Q3_Disordered    0.8              0.0       99.6        100.0      100.0             94.0        72.2            52.8            22.2
+TPM1     P09493            False     284       Highly Disordered   Q3_Disordered    0.9            100.0       90.5         99.6       99.3             84.5        60.6            46.8            18.3
 range over the 5 entries: {'PPIDR_MDP': '90.5-99.6', 'PPIDR_VSL2B': '99.2-100.0', 'PPIDR_VL3': '99.3-100.0', 'PPIDR_PONDR_FIT': '84.5-94.0', 'PPIDR_VLXT': '60.6-72.2', 'PPIDR_IUPred_L': '33.0-60.6', 'PPIDR_IUPred_S': '11.5-27.8'}
 unreviewed (TrEMBL) entries in the TNTome: 11 | among highly disordered: 6
 

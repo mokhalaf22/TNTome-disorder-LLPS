@@ -148,6 +148,7 @@ if bk.exists():
                 left_on='UniProt_ID', right_on='acc', how='left').drop(columns='acc')
 u = pd.read_csv(EXTERNAL / 'hpa_cell_line_rna' / 'rna_celline_U2OS_only.tsv', sep='\t')
 t['U2OS_RNA_nTPM_HPA'] = t.Gene.map(dict(zip(u['Gene name'], u['nTPM'])))
+t['Gene'] = t.Gene.str.rstrip(';')   # P69905: the gene field reads 'HBA1;'; the name is cleaned after the RNA lookup, so that no value changes
 
 # ---- ELM (the most disordered proteins) -------------------------------------------------------
 e = pd.read_csv(PART1 / 'elm_results' / 'elm_detailed_motifs.tsv', sep='\t')

@@ -35,6 +35,7 @@ rows = []
 for cat, folder, pattern, out, ncol in SETS:
     d = ex[ex.Category == cat].reset_index(drop=True)
     nrow = int(np.ceil(len(d) / ncol))
+    fs = 8.5 * max(1.0, ncol / 4)            # labels print at the same size in both figures at the same page width
     fig, axes = plt.subplots(nrow, ncol, figsize=(1.75 * ncol, 2.0 * nrow + 0.45))
     for ax in axes.ravel():
         ax.set_axis_off()
@@ -45,14 +46,14 @@ for cat, folder, pattern, out, ncol in SETS:
         ax.add_collection(LineCollection(seg, colors=col, linewidths=1.1, capstyle='round'))
         half = np.abs(p).max() * 1.08
         ax.set_xlim(-half, half); ax.set_ylim(-half, half); ax.set_aspect('equal')
-        ax.set_title(f'{r.Gene_Name}\nmean pLDDT {plddt.mean():.0f}', fontsize=8.5, y=-0.22)
+        ax.set_title(f'{r.Gene_Name}\nmean pLDDT {plddt.mean():.0f}', fontsize=fs, y=-0.22 * fs / 8.5)
         rows.append((cat, r.Gene_Name, r.UniProt_ID, len(plddt), round(float(plddt.mean()), 2), round(float((plddt < 50).mean() * 100), 1), round(float((plddt >= 70).mean() * 100), 1)))
-    fig.subplots_adjust(left=0.02, right=0.98, top=0.99, bottom=0.13, hspace=0.42, wspace=0.08)
+    fig.subplots_adjust(left=0.02, right=0.98, top=0.99, bottom=0.13 if fs == 8.5 else 0.17, hspace=0.42 * fs / 8.5, wspace=0.08)
     kx = fig.add_axes([0, 0, 1, 0.05]); kx.set_axis_off(); kx.set_xlim(0, 1); kx.set_ylim(0, 1)
     x = 0.5 - 0.36
     for (_, color, label), wd in zip(BANDS, [0.24, 0.16, 0.155, 0.17]):
         kx.add_patch(Rectangle((x, 0.3), 0.018, 0.5, facecolor=color, edgecolor='none'))
-        kx.text(x + 0.026, 0.55, label, ha='left', va='center', fontsize=8)
+        kx.text(x + 0.026, 0.55, label, ha='left', va='center', fontsize=8 * max(1.0, ncol / 4))
         x += wd
     fig.savefig(PART2 / 'figures' / out, dpi=600, facecolor='white'); plt.close(fig)
     print('wrote', PART2 / 'figures' / out, f'({len(d)} models)')

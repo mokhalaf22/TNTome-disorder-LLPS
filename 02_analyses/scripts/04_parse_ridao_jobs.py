@@ -31,8 +31,8 @@ def quadrant(dcdf, dch):
     if pd.isna(dcdf) or pd.isna(dch):
         return None
     if dcdf < 0:
-        return 'Q1_Disordered' if dch > 0 else 'Q2_Mixed'
-    return 'Q4_Unusual' if dch > 0 else 'Q3_Ordered'
+        return 'Q3_Disordered' if dch > 0 else 'Q2_Mixed'
+    return 'Q4_Unusual' if dch > 0 else 'Q1_Ordered'
 
 
 def parse(folder):

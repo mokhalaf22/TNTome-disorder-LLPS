@@ -20,8 +20,8 @@ counts as disordered. The MDP column that the RIDAO server writes is not used: f
 holds the sum of five of the scores divided by six (`03_parse_ridao.py` explains this, and the per-protein table
 keeps the value from that column for comparison).
 
-Version 1.1.0 of this archive goes with the revised paper. Version 1.0.0 had used the server's MDP column; see
-"Changes in version 1.1.0" at the end.
+Version 1.2.0 of this archive goes with the revised paper. Version 1.0.0 had used the server's MDP column; see
+"Changes in version 1.1.0" and "Changes in version 1.2.0" at the end.
 
 ## How the archive is organized
 
@@ -180,6 +180,10 @@ In `02_analyses/scripts/`:
 - `02_analyses/scripts/24_render_alphafold_figures.py` draws Figures 7 and 8, `24b_alphafold_galleries.py`
   Figures S4 and S5, and `24c_render_figure_9.py` Figure 9 from the AFflecto ensembles of HMGB2
   (`01_protein_table/AFflecto_HMGB2/`) and CD81 (see "Structure pictures").
+- `02_analyses/scripts/24d_afflecto_cleaved_segments.py` (raw) repeats the ensemble measures of script 18 on the
+  mature chains, without the signal peptides, transit peptides and propeptides annotated in UniProt
+  (`fetch` stores that annotation in `external_data/uniprot_cleaved_segments_2026-12/`; `analyse` writes
+  `results/afflecto_mature_chain.tsv` and its report).
 
 ### Predicted phase separation (Results 3.4: Table 5, Figures 11 and 12, Figures S2 and S3)
 
@@ -329,7 +333,8 @@ archive of the same Zenodo record (https://doi.org/10.5281/zenodo.25366588, whic
 unpacking it over this folder puts every file where the scripts look for it. These scripts read raw outputs
 and cannot be rerun without that archive: in `01_protein_table/`, `03_parse_ridao.py`,
 `18_analyze_afflecto.py`, `membrane_control/step3_tntome_from_ridao.py`, `membrane_control/step5_final.py` and
-`membrane_control/step6_vsl2_paper_scheme.py`; `24c_render_figure_9.py prepare` reads the AFflecto ensembles;
+`membrane_control/step6_vsl2_paper_scheme.py`; `24c_render_figure_9.py prepare` and
+`24d_afflecto_cleaved_segments.py analyse` read the AFflecto ensembles;
 in `02_analyses/scripts/`, `02_build_protein_table.py`, `04_parse_ridao_jobs.py` and `17_motifs.py`. Without
 the archive each of them stops with a message that names the missing folder, before anything is written. The
 tables they write are included here.
@@ -394,7 +399,7 @@ derived from Human Protein Atlas data (`01_protein_table/atlas/`, `external_data
 Khalaf MA, van der Vaart A, Uversky VN. Connecting the Drops: Computational Dissection of Intrinsic Disorder
 and Phase-Separation Propensity in the U2OS Tunneling Nanotube Proteome. Scientific Reports [journal
 reference to be added]. Code and data: Zenodo, https://doi.org/10.5281/zenodo.25366588 (all versions; version
-1.1.0 goes with the revised paper).
+1.2.0 goes with the revised paper).
 
 ## Changes in version 1.1.0
 
@@ -415,3 +420,23 @@ reference to be added]. Code and data: Zenodo, https://doi.org/10.5281/zenodo.25
 - `01_protein_table/elife99172supp1v1.xlsx` is now the file as published by eLife (MD5
   619a84d7ce92f89f34b4ed316b1e2ed1). Version 1.0.0 held a copy that had been opened and saved again: every cell
   value and formula was the same, only the workbook properties, styles and view settings differed.
+
+## Changes in version 1.2.0
+
+No result changed; the changes concern labels, two figures and one added analysis.
+- CH-CDF quadrants are numbered as in the work of Uversky and co-workers: Q1, ordered by both criteria; Q2, mixed;
+  Q3, disordered by both; Q4, unusual (version 1.1.0 had Q1 and Q3 the other way round). The values of the column
+  `CH_CDF_Quadrant`, the columns of sheet S21 and the labels of Figure 4 changed accordingly (`11_build_master_table.py`,
+  `04_parse_ridao_jobs.py`, `06_u2os_control_analysis.py`, `15_concordance_and_checks.py`, `19_generate_figures.py`,
+  `29_build_supplementary_data.py`).
+- Figure 6: overlapping numbers in panel B are moved apart, with a dot and a thin line to the true position; the
+  dashed line in panel A is labelled "30%". Figure S5: labels enlarged, so that they print at the size of those of
+  Figure S4.
+- Supplementary Data 1: the network sheets S5, S6 and S16 give the UniProt gene names of sheet S1 (sheet S5 keeps
+  the STRING name in a column of its own); sheet S6 uses for TPM1 and EEF1D the accessions of sheet S5 (P09493,
+  E9PL71), which represent the second TNTome entry of each (H7BYY1, P29692) that maps to the same STRING protein;
+  the gene name of P69905 is HBA1 (it was "HBA1;"); the definitions of two columns of sheet S4 are corrected
+  (`empirical_p` is (k + 1)/(200 + 1); `instances_after_taxon_filter` counts the instances not flagged by the
+  taxonomic filter).
+- Added `24d_afflecto_cleaved_segments.py` (flexibility of the AFflecto ensembles on the mature chains).
+

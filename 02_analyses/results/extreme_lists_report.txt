@@ -8,7 +8,7 @@ most disordered:
   genes: MARCKSL1, CDV3, CCDC124, JPT2, JPT1, PTMS, PTMA, TMSB4X, TMSB10, RPL29, STMN1, TPM1, RAMAC, TPM2, HMGB2, AKAP12
   length 44-1782 residues (median 174)
   FuzDrop: scored 14 of 16; pLLPS 0.71-1.00; predicted drivers 14
-  CH-CDF quadrant: {'Q1_Disordered': 15, 'Q2_Mixed': 1}
+  CH-CDF quadrant: {'Q3_Disordered': 15, 'Q2_Mixed': 1}
   disorder class: {'Highly Disordered': 16}
   location: {'Cytoskeleton': 8, 'Nucleus and cytoplasm': 3, 'Cytoplasm': 2, 'Nucleus only': 2, 'No curated location': 1}
 
@@ -16,6 +16,6 @@ most ordered:
   genes: CD81, PHGDH, SKIC8, PPT1, GGH, ANXA3, SMPDL3B, PLOD2, PIP, PLOD1, UBL5, PRDX5, LGALS1, NTM, THY1, NPC2, ADH5
   length 73-737 residues (median 306)
   FuzDrop: scored 17 of 17; pLLPS 0.09-0.21; predicted drivers 0
-  CH-CDF quadrant: {'Q3_Ordered': 17}
+  CH-CDF quadrant: {'Q1_Ordered': 17}
   disorder class: {'Mostly Ordered': 17}
   location: {'Secreted': 5, 'Cell membrane / junction': 3, 'ER / Golgi / endo-lysosomal': 3, 'No curated location': 2, 'Nucleus and cytoplasm': 2, 'Mitochondrion': 1, 'Cytoplasm': 1}

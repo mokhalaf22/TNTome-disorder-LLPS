@@ -1,34 +1,34 @@
 Group	UniProt_ID	Gene	Length	PPIDR_MDP	Mean_Disorder_MDP	pLLPS	LLPS_driver	CH_CDF_Quadrant	Localization_primary
-16 most disordered (PPIDR > 97%)	P49006	MARCKSL1	195	100.0	0.890857435897436	0.9971	True	Q1_Disordered	Cytoskeleton
-16 most disordered (PPIDR > 97%)	Q9UKY7	CDV3	258	100.0	0.7988023255813953	0.9977	True	Q1_Disordered	Cytoplasm
-16 most disordered (PPIDR > 97%)	Q96CT7	CCDC124	223	100.0	0.7321672645739911	0.9169	True	Q1_Disordered	Cytoskeleton
-16 most disordered (PPIDR > 97%)	Q9H910	JPT2	190	100.0	0.8182942105263159	0.995	True	Q1_Disordered	Nucleus and cytoplasm
+16 most disordered (PPIDR > 97%)	P49006	MARCKSL1	195	100.0	0.890857435897436	0.9971	True	Q3_Disordered	Cytoskeleton
+16 most disordered (PPIDR > 97%)	Q9UKY7	CDV3	258	100.0	0.7988023255813953	0.9977	True	Q3_Disordered	Cytoplasm
+16 most disordered (PPIDR > 97%)	Q96CT7	CCDC124	223	100.0	0.7321672645739911	0.9169	True	Q3_Disordered	Cytoskeleton
+16 most disordered (PPIDR > 97%)	Q9H910	JPT2	190	100.0	0.8182942105263159	0.995	True	Q3_Disordered	Nucleus and cytoplasm
 16 most disordered (PPIDR > 97%)	Q9UK76	JPT1	154	100.0	0.7943766233766234	0.9953	True	Q2_Mixed	Nucleus and cytoplasm
-16 most disordered (PPIDR > 97%)	P20962	PTMS	102	100.0	0.8822382352941177	0.9948	True	Q1_Disordered	No curated location
-16 most disordered (PPIDR > 97%)	P06454	PTMA	111	100.0	0.9161558558558556	0.995	True	Q1_Disordered	Nucleus only
-16 most disordered (PPIDR > 97%)	P62328	TMSB4X	44	100.0	0.8414977272727271			Q1_Disordered	Cytoskeleton
-16 most disordered (PPIDR > 97%)	P63313	TMSB10	44	100.0	0.790234090909091			Q1_Disordered	Cytoskeleton
-16 most disordered (PPIDR > 97%)	P47914	RPL29	159	100.0	0.8153364779874214	0.8048	True	Q1_Disordered	Cytoplasm
-16 most disordered (PPIDR > 97%)	P16949	STMN1	149	100.0	0.743918120805369	0.8598	True	Q1_Disordered	Cytoskeleton
-16 most disordered (PPIDR > 97%)	H7BYY1	TPM1	248	99.59677419354838	0.6504862903225805	0.7768	True	Q1_Disordered	Cytoskeleton
-16 most disordered (PPIDR > 97%)	Q9BTL3	RAMAC	118	98.30508474576273	0.6817762711864407	0.983	True	Q1_Disordered	Nucleus only
-16 most disordered (PPIDR > 97%)	Q5TCU3	TPM2	284	98.23943661971832	0.6568095070422535	0.7133	True	Q1_Disordered	Cytoskeleton
-16 most disordered (PPIDR > 97%)	P26583	HMGB2	209	97.60765550239236	0.7292186602870814	0.9825	True	Q1_Disordered	Nucleus and cytoplasm
-16 most disordered (PPIDR > 97%)	Q02952	AKAP12	1782	97.3063973063973	0.7930144781144781	1.0	True	Q1_Disordered	Cytoskeleton
-17 most ordered (PPIDR < 0.5%)	P12273	PIP	146	0.0	0.137831506849315	0.0864	False	Q3_Ordered	Secreted
-17 most ordered (PPIDR < 0.5%)	P04216	THY1	161	0.0	0.2323527950310559	0.1566	False	Q3_Ordered	Cell membrane / junction
-17 most ordered (PPIDR < 0.5%)	Q9P121	NTM	344	0.0	0.2299465116279069	0.1368	False	Q3_Ordered	Cell membrane / junction
-17 most ordered (PPIDR < 0.5%)	P09382	LGALS1	135	0.0	0.2091348148148148	0.1413	False	Q3_Ordered	Secreted
-17 most ordered (PPIDR < 0.5%)	P30044	PRDX5	214	0.0	0.2550747663551402	0.122	False	Q3_Ordered	Mitochondrion
-17 most ordered (PPIDR < 0.5%)	Q9BZL1	UBL5	73	0.0	0.2295369863013699	0.1014	False	Q3_Ordered	Nucleus and cytoplasm
-17 most ordered (PPIDR < 0.5%)	Q02809	PLOD1	727	0.0	0.1813580467675378	0.1813	False	Q3_Ordered	ER / Golgi / endo-lysosomal
-17 most ordered (PPIDR < 0.5%)	P61916	NPC2	151	0.0	0.2586496688741722	0.1573	False	Q3_Ordered	Secreted
-17 most ordered (PPIDR < 0.5%)	P11766	ADH5	374	0.0	0.1823772727272727	0.1188	False	Q3_Ordered	Cytoplasm
-17 most ordered (PPIDR < 0.5%)	O00469	PLOD2	737	0.1356852103120759	0.1591937584803256	0.1156	False	Q3_Ordered	ER / Golgi / endo-lysosomal
-17 most ordered (PPIDR < 0.5%)	Q92485	SMPDL3B	455	0.2197802197802197	0.1887903296703296	0.1635	False	Q3_Ordered	Secreted
-17 most ordered (PPIDR < 0.5%)	P12429	ANXA3	323	0.3095975232198142	0.2489647058823529	0.2145	False	Q3_Ordered	No curated location
-17 most ordered (PPIDR < 0.5%)	Q92820	GGH	318	0.3144654088050315	0.1541540880503144	0.1195	False	Q3_Ordered	Secreted
-17 most ordered (PPIDR < 0.5%)	P50897	PPT1	306	0.326797385620915	0.1817418300653595	0.1141	False	Q3_Ordered	ER / Golgi / endo-lysosomal
-17 most ordered (PPIDR < 0.5%)	Q9GZS3	SKIC8	305	0.3278688524590163	0.1716222950819672	0.1237	False	Q3_Ordered	Nucleus and cytoplasm
-17 most ordered (PPIDR < 0.5%)	O43175	PHGDH	533	0.3752345215759849	0.2486692307692308	0.1623	False	Q3_Ordered	No curated location
-17 most ordered (PPIDR < 0.5%)	P60033	CD81	236	0.423728813559322	0.1295207627118643	0.1063	False	Q3_Ordered	Cell membrane / junction
+16 most disordered (PPIDR > 97%)	P20962	PTMS	102	100.0	0.8822382352941177	0.9948	True	Q3_Disordered	No curated location
+16 most disordered (PPIDR > 97%)	P06454	PTMA	111	100.0	0.9161558558558556	0.995	True	Q3_Disordered	Nucleus only
+16 most disordered (PPIDR > 97%)	P62328	TMSB4X	44	100.0	0.8414977272727271			Q3_Disordered	Cytoskeleton
+16 most disordered (PPIDR > 97%)	P63313	TMSB10	44	100.0	0.790234090909091			Q3_Disordered	Cytoskeleton
+16 most disordered (PPIDR > 97%)	P47914	RPL29	159	100.0	0.8153364779874214	0.8048	True	Q3_Disordered	Cytoplasm
+16 most disordered (PPIDR > 97%)	P16949	STMN1	149	100.0	0.743918120805369	0.8598	True	Q3_Disordered	Cytoskeleton
+16 most disordered (PPIDR > 97%)	H7BYY1	TPM1	248	99.59677419354838	0.6504862903225805	0.7768	True	Q3_Disordered	Cytoskeleton
+16 most disordered (PPIDR > 97%)	Q9BTL3	RAMAC	118	98.30508474576273	0.6817762711864407	0.983	True	Q3_Disordered	Nucleus only
+16 most disordered (PPIDR > 97%)	Q5TCU3	TPM2	284	98.23943661971832	0.6568095070422535	0.7133	True	Q3_Disordered	Cytoskeleton
+16 most disordered (PPIDR > 97%)	P26583	HMGB2	209	97.60765550239236	0.7292186602870814	0.9825	True	Q3_Disordered	Nucleus and cytoplasm
+16 most disordered (PPIDR > 97%)	Q02952	AKAP12	1782	97.3063973063973	0.7930144781144781	1.0	True	Q3_Disordered	Cytoskeleton
+17 most ordered (PPIDR < 0.5%)	P12273	PIP	146	0.0	0.137831506849315	0.0864	False	Q1_Ordered	Secreted
+17 most ordered (PPIDR < 0.5%)	P04216	THY1	161	0.0	0.2323527950310559	0.1566	False	Q1_Ordered	Cell membrane / junction
+17 most ordered (PPIDR < 0.5%)	Q9P121	NTM	344	0.0	0.2299465116279069	0.1368	False	Q1_Ordered	Cell membrane / junction
+17 most ordered (PPIDR < 0.5%)	P09382	LGALS1	135	0.0	0.2091348148148148	0.1413	False	Q1_Ordered	Secreted
+17 most ordered (PPIDR < 0.5%)	P30044	PRDX5	214	0.0	0.2550747663551402	0.122	False	Q1_Ordered	Mitochondrion
+17 most ordered (PPIDR < 0.5%)	Q9BZL1	UBL5	73	0.0	0.2295369863013699	0.1014	False	Q1_Ordered	Nucleus and cytoplasm
+17 most ordered (PPIDR < 0.5%)	Q02809	PLOD1	727	0.0	0.1813580467675378	0.1813	False	Q1_Ordered	ER / Golgi / endo-lysosomal
+17 most ordered (PPIDR < 0.5%)	P61916	NPC2	151	0.0	0.2586496688741722	0.1573	False	Q1_Ordered	Secreted
+17 most ordered (PPIDR < 0.5%)	P11766	ADH5	374	0.0	0.1823772727272727	0.1188	False	Q1_Ordered	Cytoplasm
+17 most ordered (PPIDR < 0.5%)	O00469	PLOD2	737	0.1356852103120759	0.1591937584803256	0.1156	False	Q1_Ordered	ER / Golgi / endo-lysosomal
+17 most ordered (PPIDR < 0.5%)	Q92485	SMPDL3B	455	0.2197802197802197	0.1887903296703296	0.1635	False	Q1_Ordered	Secreted
+17 most ordered (PPIDR < 0.5%)	P12429	ANXA3	323	0.3095975232198142	0.2489647058823529	0.2145	False	Q1_Ordered	No curated location
+17 most ordered (PPIDR < 0.5%)	Q92820	GGH	318	0.3144654088050315	0.1541540880503144	0.1195	False	Q1_Ordered	Secreted
+17 most ordered (PPIDR < 0.5%)	P50897	PPT1	306	0.326797385620915	0.1817418300653595	0.1141	False	Q1_Ordered	ER / Golgi / endo-lysosomal
+17 most ordered (PPIDR < 0.5%)	Q9GZS3	SKIC8	305	0.3278688524590163	0.1716222950819672	0.1237	False	Q1_Ordered	Nucleus and cytoplasm
+17 most ordered (PPIDR < 0.5%)	O43175	PHGDH	533	0.3752345215759849	0.2486692307692308	0.1623	False	Q1_Ordered	No curated location
+17 most ordered (PPIDR < 0.5%)	P60033	CD81	236	0.423728813559322	0.1295207627118643	0.1063	False	Q1_Ordered	Cell membrane / junction

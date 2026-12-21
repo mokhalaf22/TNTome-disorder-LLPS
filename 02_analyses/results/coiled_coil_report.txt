@@ -11,8 +11,8 @@ unreviewed (TrEMBL) entries in the TNTome: 11 | among highly disordered: 6
 
 === Sensitivity of the disorder classes and of the driver share to coiled-coil proteins ===
                                                              set  proteins  excluded  highly_disordered  highly_disordered_pct  mostly_ordered_pct  median_PPIDR  scored_highly_disordered  drivers  drivers_pct
-                                                    All proteins      1176         0                255                   21.7                37.7          17.6                       253      219         86.6
-                         Without TPM1 (H7BYY1) and TPM2 (Q5TCU3)      1174         2                253                   21.6                37.7          17.6                       251      217         86.5
-                                 Without the tropomyosin entries      1171         5                250                   21.3                37.8          17.5                       248      215         86.7
-Without tropomyosins and proteins over 50% annotated coiled coil      1158        18                239                   20.6                38.3          17.3                       237      206         86.9
-              Without tropomyosins and any annotated coiled coil      1083        93                196                   18.1                40.3          15.3                       194      169         87.1
+                                                    All proteins      1176         0                260                   22.1                30.4          21.3                       258      220         85.3
+                         Without TPM1 (H7BYY1) and TPM2 (Q5TCU3)      1174         2                258                   22.0                30.5          21.2                       256      218         85.2
+                                 Without the tropomyosin entries      1171         5                255                   21.8                30.6          21.2                       253      216         85.4
+Without tropomyosins and proteins over 50% annotated coiled coil      1158        18                244                   21.1                30.9          20.9                       242      207         85.5
+              Without tropomyosins and any annotated coiled coil      1083        93                199                   18.4                32.6          18.9                       197      169         85.8

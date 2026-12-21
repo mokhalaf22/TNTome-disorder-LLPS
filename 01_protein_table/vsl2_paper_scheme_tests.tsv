@@ -1,0 +1,4 @@
+comparison	chi2_four_groups	p_four_groups	highly_TNTome_pct	highly_other_pct	odds_ratio_highly	p_highly_fisher
+TNTome vs whole proteome	34.4	1.67e-07	36.5	39.8	0.87	2.52e-02
+TNTome vs membrane reference set	22.6	4.99e-05	36.5	29.1	1.4	5.59e-06
+TNTome vs reference set, expressed in U2OS (nTPM >= 1)	6.9	7.39e-02	36.5	33.4	1.15	8.16e-02

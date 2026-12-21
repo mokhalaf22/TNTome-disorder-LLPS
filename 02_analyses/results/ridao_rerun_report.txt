@@ -1,10 +1,10 @@
 U2OS control: 6182 proteins parsed; length check against RIDAO summary: 6182 identical
-   PPIDR computed here (>= 0.5) vs RIDAO summary column: identical to 0.01 for 6038, different for 144; class changes: 1
-   classes: {'Partially Disordered': 1723, 'Mostly Ordered': 1717, 'Highly Disordered': 1496, 'Moderately Disordered': 1246}
+   PPIDR computed here (>= 0.5) vs RIDAO summary column: identical to 0.01 for 4569, different for 1613; class changes: 347
+   classes: {'Partially Disordered': 1959, 'Highly Disordered': 1510, 'Mostly Ordered': 1424, 'Moderately Disordered': 1289}
 
 Repeatability: 771 TNTome proteins scored again in December 2026 and compared with the final-run values
-   same length: 771; PPIDR identical to 0.01: 769; largest absolute difference: 1.087; Pearson r = 0.999994
-   same disorder class: 770; same CH-CDF quadrant: 771; largest |dCDF| difference 0.00000; largest |dCH| difference 0.00000
+   same length: 771; PPIDR identical to 0.01: 770; largest absolute difference: 0.781; Pearson r = 0.999998
+   same disorder class: 771; same CH-CDF quadrant: 771; largest |dCDF| difference 0.00000; largest |dCH| difference 0.00000
    same number of disordered regions: 771; same longest region: 771
 
 IUPred-long cross-check: 3960 control proteins also scored through the public IUPred2A server; same sequence length for 3960; Pearson r of PPIDR = 0.9992; mean absolute difference 0.79 percentage points; highly disordered by both or neither: 99.2%

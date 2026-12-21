@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 02_analyses/figures/alphafold_panels/render_panels.py
 02_analyses/figures/alphafold_panels/render_log.txt
+02_analyses/figures/ensemble_panels/render.tcl
+external_data/elm_class_definitions/elms_index.tsv

@@ -2,40 +2,40 @@
 STRING PROTEIN-PROTEIN INTERACTION NETWORK ANALYSIS
 ======================================================================
 
-Analysis Date: 2026-07-02 17:53:06
+Analysis Date: 2026-12-20 14:25:44
 STRING version: 12.0
 Species: 9606
 Confidence threshold: 400
 
 MAPPING RESULTS
 ----------------------------------------------------------------------
-Proteins queried: 217
-Successfully mapped: 217
+Proteins queried: 218
+Successfully mapped: 218
 
 NETWORK STATISTICS
 ----------------------------------------------------------------------
-Total interactions: 2200
-Proteins in network: 209
-Mean degree: 21.05
+Total interactions: 2221
+Proteins in network: 210
+Mean degree: 21.15
 Median degree: 13.00
 Max degree: 91
 Hub proteins: 21
 
 FUNCTIONAL ENRICHMENT
 ----------------------------------------------------------------------
-Significant terms (FDR<0.05): 701
+Significant terms (FDR<0.05): 706
 
 Top 10 enriched terms:
-  - RNA binding (FDR: 4.85e-71)
-  - Phosphoprotein (FDR: 1.66e-62)
-  - Digestive gland (FDR: 1.96e-60)
-  - Acetylation (FDR: 9.24e-59)
-  - Viscus (FDR: 3.47e-55)
-  - Liver (FDR: 3.71e-50)
-  - Endocrine gland (FDR: 1.42e-49)
-  - Gland (FDR: 2.42e-49)
-  - Methylation (FDR: 5.74e-44)
-  - RNA-binding (FDR: 2.24e-41)
+  - RNA binding (FDR: 7.51e-72)
+  - Phosphoprotein (FDR: 7.30e-63)
+  - Digestive gland (FDR: 4.53e-61)
+  - Acetylation (FDR: 2.38e-59)
+  - Viscus (FDR: 1.20e-55)
+  - Liver (FDR: 7.76e-51)
+  - Endocrine gland (FDR: 5.67e-50)
+  - Gland (FDR: 1.02e-49)
+  - Methylation (FDR: 8.60e-44)
+  - RNA-binding (FDR: 3.13e-41)
 
 OUTPUT FILES
 ----------------------------------------------------------------------

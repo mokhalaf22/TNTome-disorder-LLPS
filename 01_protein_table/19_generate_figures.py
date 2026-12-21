@@ -18,7 +18,7 @@ Mostly Ordered = blue #3465A4, Partially = violet #8E5FBF, Moderately = pink #E2
   fig_quadrant_llps         quadrant_LLPS.png          Figure S3
 
 FuzDrop scores: PTMA (0.995) and MARCKSL1 (0.997) were scored after one glycine was appended; TMSB4X and TMSB10
-have no score. This gives 253 scored highly disordered proteins: 219 predicted drivers and 34 non-drivers.
+have no score. This gives 258 scored highly disordered proteins: 220 predicted drivers and 38 non-drivers.
 
 Run from inside 01_protein_table/:   python3 19_generate_figures.py
 Inputs:
@@ -63,7 +63,7 @@ CLASS_COLORS = {'Mostly Ordered': C_MOSTLY, 'Partially Disordered': C_PARTIAL,
 
 # FuzDrop rescue: the 2 rescued pLLPS values are stored IN THE DATA
 # (fuzdrop_drivers.csv + master_integration_table.tsv), so figures read them directly
-# (253 scored / 219 drivers). RESCUED_IDS is used only by the exclude_rescued option of
+# (258 scored / 220 drivers). RESCUED_IDS is used only by the exclude_rescued option of
 # _pllps_scored(), which no figure in this script sets.
 RESCUED_IDS = {'P06454', 'P49006'}   # only PTMA & MARCKSL1 rescued (+G); TMSB4X/TMSB10 stay timeouts
 
@@ -83,22 +83,23 @@ master = pd.read_csv(MASTER, sep='\t', low_memory=False)
 
 
 # =====================================================================
-# Disorder extremes (bilateral), numbered 1-30   [extremes_annotated.csv]   -> Figure 6 of the paper
+# Disorder extremes (bilateral), numbered 1-33   [extremes_annotated.csv]   -> Figure 6 of the paper
 # =====================================================================
 def fig_disorder_extremes():
     ext = pd.read_csv(EXTREMES)
     ext['Label'] = ext['Gene_Name'].where(~ext['Gene_Name'].isin(['CHECK_MANUALLY', '', None]),
                                            ext['UniProt_ID'])
-    dis = ext[ext['Category'] == 'Top_15_Disordered'].sort_values(
-        ['Percent_Disordered', 'Mean_Disorder_MDP'], ascending=False).reset_index(drop=True)
-    ordd = ext[ext['Category'] == 'Top_15_Ordered'].sort_values(
-        ['dCDF', 'dCH'], ascending=[False, True]).reset_index(drop=True)
-    dis['Num'] = range(1, len(dis) + 1)
-    ordd['Num'] = range(len(dis) + 1, len(dis) + len(ordd) + 1)
+    # both lists in the order of Table 4 (Rank): the most extreme protein of each list first
+    dis = ext[ext['Category'] == 'Most_Disordered'].sort_values('Rank').reset_index(drop=True)
+    ordd = ext[ext['Category'] == 'Most_Ordered'].sort_values('Rank').reset_index(drop=True)
+    dis['Num'], ordd['Num'] = dis['Rank'], ordd['Rank']
+    assert list(dis['Num']) + list(ordd['Num']) == list(range(1, len(ext) + 1))
     allp = pd.concat([dis, ordd], ignore_index=True)
-    allp['Color'] = np.where(allp['Num'] <= 15, C_HIGH, C_MOSTLY)
+    nd = len(dis)
+    lab_dis, lab_ord = f'1–{nd} most disordered', f'{nd + 1}–{len(allp)} most ordered'
+    allp['Color'] = np.where(allp['Num'] <= nd, C_HIGH, C_MOSTLY)
 
-    fig, (axA, axB) = plt.subplots(1, 2, figsize=(14.5, 9),
+    fig, (axA, axB) = plt.subplots(1, 2, figsize=(14.5, 9.8),
                                    gridspec_kw={'width_ratios': [1.15, 1.0]})
     fig.subplots_adjust(left=0.15, right=0.98, wspace=0.26, top=0.9, bottom=0.09)
 
@@ -123,8 +124,8 @@ def fig_disorder_extremes():
         axA.text(val + 1.6, yi, txt, va='center', ha='left', fontsize=7.8,
                  color='#333333', fontfamily=FONT, zorder=5)
 
-    # faint divider between disordered (top 15) and ordered (bottom 15)
-    axA.axhline(n - 15 - 0.5, color='#CCCCCC', lw=0.8, zorder=1)
+    # faint divider between the most disordered and the most ordered proteins
+    axA.axhline(n - nd - 0.5, color='#CCCCCC', lw=0.8, zorder=1)
 
     # left-aligned gene-name label column
     axA.set_yticks(y)
@@ -134,15 +135,15 @@ def fig_disorder_extremes():
     for t in axA.get_yticklabels():
         num = int(t.get_text().split('.')[0])
         t.set_horizontalalignment('left')
-        t.set_color(C_HIGH if num <= 15 else C_MOSTLY)   # 1–15 red, 16–30 blue
+        t.set_color(C_HIGH if num <= nd else C_MOSTLY)   # most disordered red, most ordered blue
         t.set_fontfamily(FONT); t.set_fontweight('bold'); t.set_fontsize(9.2)
     axA.set_xlabel('Disordered Residues (%)', fontsize=10.5)
     axA.spines['left'].set_visible(False)
     axA.set_title('A', fontweight='bold', loc='left', fontsize=15, pad=8)
     axA.legend(handles=[Line2D([0],[0], marker='s', color='w', markerfacecolor=C_HIGH, markersize=10,
-                               label='1–15 most disordered'),
+                               label=lab_dis),
                         Line2D([0],[0], marker='s', color='w', markerfacecolor=C_MOSTLY, markersize=10,
-                               label='16–30 most ordered')],
+                               label=lab_ord)],
                loc='lower right', bbox_to_anchor=(0.99, 0.06), fontsize=8.5,
                framealpha=0.95, edgecolor='#DDDDDD')
 
@@ -154,7 +155,7 @@ def fig_disorder_extremes():
         axB.text(r['dCDF'], r['dCH'], str(int(r['Num'])), color=r['Color'],
                  fontsize=9.2, fontweight='bold', fontfamily=FONT,   # match Panel A names
                  ha='center', va='center', zorder=4)
-    # extra head/foot room so the guide labels clear numbers 1 and 16
+    # extra head/foot room so the guide labels clear the numbers
     axB.set_xlim(v['dCDF'].min()-0.06, v['dCDF'].max()+0.06)
     axB.set_ylim(v['dCH'].min()-0.16, v['dCH'].max()+0.16)
     axB.text(0.02, 0.99, 'more disordered', transform=axB.transAxes, fontsize=8.5,
@@ -165,9 +166,9 @@ def fig_disorder_extremes():
     axB.set_ylabel('dCH (charge–hydropathy distance)', fontsize=10.5)
     axB.set_title('B', fontweight='bold', loc='left', fontsize=15, pad=8)
     axB.legend(handles=[Line2D([0],[0], marker='o', color='w', markerfacecolor=C_HIGH, markersize=9,
-                               label='1–15 most disordered'),
+                               label=lab_dis),
                         Line2D([0],[0], marker='o', color='w', markerfacecolor=C_MOSTLY, markersize=9,
-                               label='16–30 most ordered')],
+                               label=lab_ord)],
                loc='upper right', fontsize=8.5, framealpha=0.95, edgecolor='#DDDDDD')
 
     save(fig, 'disorder_extremes')
@@ -275,7 +276,7 @@ def _pllps_scored(exclude_rescued=False):
 
 
 # =====================================================================
-# pLLPS distribution (253 scored / 219 drivers / 34 non-drivers)   -> Figure 11
+# pLLPS distribution (258 scored / 220 drivers / 38 non-drivers)   -> Figure 11
 # =====================================================================
 def fig_pllps_distribution():
     fv = _pllps_scored()

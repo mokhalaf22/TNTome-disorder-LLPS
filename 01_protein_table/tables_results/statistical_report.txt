@@ -6,79 +6,79 @@ TNTome INTRINSIC DISORDER & LLPS — STATISTICAL ANALYSIS REPORT
 ----------------------------------------
   Total TNTome proteins                     1177
   With RIDAO disorder data                  1176
-  Highly Disordered (≥50%)                  255
-  FuzDrop successfully analyzed             253
-  LLPS drivers (pLLPS ≥ 0.60)               219
-  STRING mapped                             209
+  Highly Disordered (≥50%)                  260
+  FuzDrop successfully analyzed             258
+  LLPS drivers (pLLPS ≥ 0.60)               220
+  STRING mapped                             210
   STRING hub proteins                       21
 
 2. DISORDER CLASSIFICATION DISTRIBUTION
 ----------------------------------------
-  Mostly Ordered                    443  ( 37.6%)
-  Partially Disordered              304  ( 25.8%)
-  Moderately Disordered             174  ( 14.8%)
-  Highly Disordered                 255  ( 21.7%)
+  Mostly Ordered                    358  ( 30.4%)
+  Partially Disordered              364  ( 30.9%)
+  Moderately Disordered             194  ( 16.5%)
+  Highly Disordered                 260  ( 22.1%)
 
-  Mean ± SD:   27.6 ± 27.2%
-  Median:      17.6%
-  IQR:         4.5% – 45.8%
+  Mean ± SD:   29.7 ± 26.2%
+  Median:      21.3%
+  IQR:         8.0% – 46.0%
 
 3. RIDAO vs D2P2 CONCORDANCE
 ----------------------------------------
-  N proteins with both predictors:  246
-  Pearson r   = 0.8293  (p = 1.36e-63)
-  Spearman ρ  = 0.8425  (p = 1.71e-67)
-  Mean |Δ|    = 6.8%
+  N proteins with both predictors:  251
+  Pearson r   = 0.8382  (p = 1.62e-67)
+  Spearman ρ  = 0.8501  (p = 2.66e-71)
+  Mean |Δ|    = 7.0%
 
 4. DISORDER vs ABUNDANCE
 ----------------------------------------
-  Pearson r   = -0.0221  (p = 4.49e-01)
-  Spearman ρ  = 0.0051  (p = 8.62e-01)
+  Pearson r   = -0.0145  (p = 6.18e-01)
+  Spearman ρ  = 0.0168  (p = 5.64e-01)
 
   Disorder (%) by iBAQ quartile:
-    Q1_Low      mean = 29.3%  (n = 294)
-    Q2          mean = 26.1%  (n = 294)
-    Q3          mean = 27.6%  (n = 294)
-    Q4_High     mean = 27.4%  (n = 294)
-  Kruskal-Wallis H = 1.79,  p = 6.16e-01
+    Q1_Low      mean = 30.9%  (n = 294)
+    Q2          mean = 28.3%  (n = 294)
+    Q3          mean = 29.8%  (n = 294)
+    Q4_High     mean = 29.6%  (n = 294)
+  Kruskal-Wallis H = 1.26,  p = 7.39e-01
 
 5. LLPS PHASE SEPARATION ANALYSIS
 ----------------------------------------
-  Analyzed: 253
-  Drivers:     219 (86.6%)
-  Non-drivers: 34 (13.4%)
+  Analyzed: 258
+  Drivers:     220 (85.3%)
+  Non-drivers: 38 (14.7%)
 
-  pLLPS — Drivers:     mean = 0.9500, median = 0.9945
-  pLLPS — Non-drivers: mean = 0.3734, median = 0.3565
+  pLLPS — Drivers:     mean = 0.9492, median = 0.9945
+  pLLPS — Non-drivers: mean = 0.3652, median = 0.3479
 
-  pLLPS vs Disorder%:     Spearman ρ = 0.3957  (p = 6.52e-11)
-  pLLPS vs log₁₀(iBAQ):  Pearson r  = -0.3433  (p = 2.08e-08)
-  pLLPS vs Seq Length:    Pearson r  = 0.2820  (p = 5.20e-06)
+  pLLPS vs Disorder%:     Spearman ρ = 0.4059  (p = 1.18e-11)
+  pLLPS vs log₁₀(iBAQ):  Pearson r  = -0.3414  (p = 1.83e-08)
+  pLLPS vs Seq Length:    Pearson r  = 0.2905  (p = 2.08e-06)
 
 6. PPI NETWORK ANALYSIS
 ----------------------------------------
-  Mapped proteins: 209
-  Network edges:   2200
+  Mapped proteins: 210
+  Network edges:   2221
   Hub proteins:    21
 
-  Degree: mean = 21.1, median = 13, range = 1–91
+  Degree: mean = 21.2, median = 13, range = 1–91
 
-  Hub vs Non-hub degree (MWU):    U = 3948, p = 5.80e-14
-  Hub vs Non-hub disorder (MWU):  U = 1620, p = 1.79e-01  (hub = 67.3%, non-hub = 72.0%)
-  Hub vs Non-hub pLLPS (MWU):     U = 2394, p = 1.10e-01  (hub = 0.9914, non-hub = 0.9475)
+  Hub vs Non-hub degree (MWU):    U = 3969, p = 5.72e-14
+  Hub vs Non-hub disorder (MWU):  U = 1638, p = 1.90e-01  (hub = 67.3%, non-hub = 72.0%)
+  Hub vs Non-hub pLLPS (MWU):     U = 2416, p = 1.03e-01  (hub = 0.9914, non-hub = 0.9466)
 
-  Degree vs Disorder%:  Spearman ρ = -0.1578  (p = 2.25e-02)
-  Degree vs pLLPS:      Spearman ρ = 0.1342  (p = 5.27e-02)
+  Degree vs Disorder%:  Spearman ρ = -0.1605  (p = 2.00e-02)
+  Degree vs pLLPS:      Spearman ρ = 0.1283  (p = 6.34e-02)
 
 7. COMPARTMENT ENRICHMENT OF LLPS DRIVERS (Fisher's exact)
 ----------------------------------------
   Compartment       TNTome%   Driver%       OR       p-value   Sig
-  Membrane            55.2%     49.3%     0.68     3.582e-01  n.s.
-  Nuclear             48.3%     58.0%     3.31     2.691e-03     *
-  Cytoskeletal        15.2%     20.5%     1.50     4.967e-01  n.s.
-  Exosome             47.3%     22.4%     0.47     5.456e-02  n.s.
-  Ribosomal            7.6%      3.2%     0.05     1.934e-08     *
-  Mitochondrial       13.0%      2.3%     0.37     2.390e-01  n.s.
+  Membrane            55.2%     49.5%     0.79     5.991e-01  n.s.
+  Nuclear             48.3%     57.7%     2.63     8.248e-03     *
+  Cytoskeletal        15.2%     20.9%     1.17     8.304e-01  n.s.
+  Exosome             47.3%     22.7%     0.50     6.964e-02  n.s.
+  Ribosomal            7.6%      3.2%     0.06     7.833e-08     *
+  Mitochondrial       13.0%      2.3%     0.27     9.755e-02  n.s.
 
 8. CH-CDF QUADRANT DISTRIBUTION
 ----------------------------------------
@@ -91,40 +91,40 @@ TNTome INTRINSIC DISORDER & LLPS — STATISTICAL ANALYSIS REPORT
 ----------------------------------------
 
   [Process]
-    mRNA processing                                          n =  48  FDR = 2.95e-27
-    mRNA metabolic process                                   n =  53  FDR = 5.19e-27
-    Regulation of mRNA metabolic process                     n =  40  FDR = 6.71e-26
-    RNA processing                                           n =  58  FDR = 1.01e-24
-    Gene expression                                          n =  86  FDR = 1.13e-24
+    mRNA processing                                          n =  48  FDR = 3.69e-27
+    mRNA metabolic process                                   n =  53  FDR = 6.63e-27
+    Regulation of mRNA metabolic process                     n =  41  FDR = 6.63e-27
+    RNA processing                                           n =  58  FDR = 1.31e-24
+    Gene expression                                          n =  86  FDR = 1.67e-24
 
   [Function]
-    RNA binding                                              n = 126  FDR = 4.85e-71
-    Nucleic acid binding                                     n = 138  FDR = 2.01e-39
-    mRNA binding                                             n =  48  FDR = 2.67e-34
-    Heterocyclic compound binding                            n = 141  FDR = 2.08e-22
-    Binding                                                  n = 205  FDR = 6.05e-22
+    RNA binding                                              n = 127  FDR = 7.51e-72
+    Nucleic acid binding                                     n = 139  FDR = 6.56e-40
+    mRNA binding                                             n =  48  FDR = 3.37e-34
+    Heterocyclic compound binding                            n = 142  FDR = 9.77e-23
+    Organic cyclic compound binding                          n = 142  FDR = 2.88e-22
 
   [Component]
-    Ribonucleoprotein complex                                n =  55  FDR = 3.74e-27
-    Nucleus                                                  n = 158  FDR = 9.01e-21
-    Nuclear lumen                                            n = 116  FDR = 3.35e-19
-    Spliceosomal complex                                     n =  28  FDR = 6.22e-19
-    Nucleoplasm                                              n = 110  FDR = 6.69e-19
+    Ribonucleoprotein complex                                n =  56  FDR = 5.42e-28
+    Nucleus                                                  n = 159  FDR = 4.85e-21
+    Nuclear lumen                                            n = 117  FDR = 1.45e-19
+    Spliceosomal complex                                     n =  28  FDR = 7.06e-19
+    Nucleoplasm                                              n = 110  FDR = 1.06e-18
 
   [KEGG]
-    Spliceosome                                              n =  27  FDR = 4.56e-22
-    RNA transport                                            n =  13  FDR = 1.04e-05
-    Amyotrophic lateral sclerosis                            n =  16  FDR = 3.10e-04
-    mRNA surveillance pathway                                n =   8  FDR = 1.20e-03
+    Spliceosome                                              n =  27  FDR = 5.16e-22
+    RNA transport                                            n =  13  FDR = 1.10e-05
+    Amyotrophic lateral sclerosis                            n =  16  FDR = 3.30e-04
+    mRNA surveillance pathway                                n =   8  FDR = 1.30e-03
 
 10. KEY TNT PROTEINS STATUS
 ----------------------------------------
   UniProt    Name         Dis%                     Class    pLLPS  Driver
   P21926     CD9          2.2%            Mostly Ordered        —     nan
-  P60033     CD81         0.0%            Mostly Ordered        —     nan
+  P60033     CD81         0.4%            Mostly Ordered        —     nan
   P08962     CD63         1.3%            Mostly Ordered        —     nan
-  P48509     CD151        1.6%            Mostly Ordered        —     nan
+  P48509     CD151        2.0%            Mostly Ordered        —     nan
   P35580     MYH10       56.5%         Highly Disordered   0.8454    True
   P19022     CDH2        18.2%      Partially Disordered        —     nan
-  P63261     ACTG1        1.1%            Mostly Ordered        —     nan
+  P63261     ACTG1        3.2%            Mostly Ordered        —     nan
   P30040     ERp29       13.0%      Partially Disordered        —     nan

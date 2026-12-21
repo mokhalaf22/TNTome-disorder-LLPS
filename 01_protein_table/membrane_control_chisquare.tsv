@@ -1,5 +1,5 @@
 label	chi2	df	p	direction
 VSL2B  membrane-full vs TNTome	17.25644724272412	3	0.0006258924921497674	TNTome MORE disordered than membrane
 VSL2B  membrane-cleaned vs TNTome	17.050430076658923	3	0.0006900630992994996	TNTome MORE disordered than membrane
-MDP  membrane-full vs TNTome	34.843051193916715	3	1.3149007776318307e-07	TNTome MORE disordered than membrane
-MDP  membrane-cleaned vs TNTome	34.68533241714426	3	1.419738399470399e-07	TNTome MORE disordered than membrane
+MDP  membrane-full vs TNTome	33.91452535641185	3	2.065234017804484e-07	TNTome MORE disordered than membrane
+MDP  membrane-cleaned vs TNTome	33.64391141942191	3	2.3555241627274576e-07	TNTome MORE disordered than membrane

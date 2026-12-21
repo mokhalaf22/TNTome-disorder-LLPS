@@ -1,5 +1,5 @@
-community	size	from_D219	from_D111	manuscript_hubs	top_role	top_location	most_connected
-1	117	67	50	0	Other cytosolic and nuclear	Cytoskeleton	FN1, FLNA, MYH9, CD44, EZR, VIM, LMNA, SQSTM1, CTTN, FLNB
+community	size	from_DHD	from_DOUT	manuscript_hubs	top_role	top_location	most_connected
+1	117	68	49	0	Other cytosolic and nuclear	Cytoskeleton	FN1, FLNA, MYH9, CD44, EZR, VIM, LMNA, SQSTM1, CTTN, FLNB
 2	74	61	13	17	RNA-binding / RNA processing	Nucleus only	HNRNPA1, HNRNPC, SRSF1, HNRNPA2B1, HNRNPK, HNRNPH1, DHX9, HNRNPU, SRSF3, HNRNPM
 3	54	37	17	2	Other cytosolic and nuclear	Nucleus only	NPM1, NCL, TRIM28, PARP1, POLR2A, H2BC21, H2AX, POLR2C, PTMA, CBX3
 4	45	28	17	0	Translation machinery	Cytoplasm	RPS6, SERBP1, RPSA, EIF4G1, EIF3G, RPS10, EIF4H, BTF3, RPLP2, RPL23A

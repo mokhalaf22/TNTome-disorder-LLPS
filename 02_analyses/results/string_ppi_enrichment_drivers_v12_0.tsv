@@ -1,5 +1,5 @@
 number_of_nodes	number_of_edges	average_node_degree	local_clustering_coefficient	expected_number_of_edges	p_value	background	required_score
-217	2200	20.28	0.519	488	0.0	genome background	400
-217	856	7.89	0.55	150	0.0	genome background	700
-217	2200	20.28	0.519	1190	0.0	TNTome background	400
-217	856	7.89	0.55	412	0.0	TNTome background	700
+218	2221	20.38	0.517	496	0.0	genome background	400
+218	859	7.88	0.553	151	0.0	genome background	700
+218	2221	20.38	0.517	1204	0.0	TNTome background	400
+218	859	7.88	0.553	414	0.0	TNTome background	700

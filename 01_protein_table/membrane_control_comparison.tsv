@@ -1,6 +1,6 @@
-Disorder_class	TNTome_MDP (published)	Membrane_full_MDP	Membrane_cleaned_MDP	TNTome_VSL2B	WholeProteome_VSL2 (Antonietti)	Membrane_full_VSL2B	Membrane_cleaned_VSL2B	TNTome_IUPredL	Membrane_full_IUPredL	Membrane_cleaned_IUPredL
-Mostly Ordered	443 (37.7%)	1033 (37.0%)	1029 (37.0%)	30 (2.6%)	— (5.5%)	95 (3.4%)	94 (3.4%)	542 (46.1%)	1365 (48.9%)	1362 (48.9%)
-Partially Disordered	304 (25.9%)	884 (31.7%)	883 (31.7%)	471 (40.1%)	— (33.7%)	1202 (43.1%)	1200 (43.1%)	293 (24.9%)	763 (27.4%)	761 (27.3%)
-Moderately Disordered	174 (14.8%)	461 (16.5%)	460 (16.5%)	289 (24.6%)	— (23.5%)	753 (27.0%)	751 (27.0%)	150 (12.8%)	362 (13.0%)	361 (13.0%)
-Highly Disordered	255 (21.7%)	411 (14.7%)	411 (14.8%)	386 (32.8%)	— (37.4%)	739 (26.5%)	738 (26.5%)	191 (16.2%)	299 (10.7%)	299 (10.7%)
+Disorder_class	TNTome_MDP (published)	Membrane_full_MDP	Membrane_cleaned_MDP	TNTome_VSL2B	WholeProteome_VSL2 (Mohammed & Uversky 2022)	Membrane_full_VSL2B	Membrane_cleaned_VSL2B	TNTome_IUPredL	Membrane_full_IUPredL	Membrane_cleaned_IUPredL
+Mostly Ordered	358 (30.4%)	862 (30.9%)	859 (30.9%)	30 (2.6%)	— (5.5%)	95 (3.4%)	94 (3.4%)	542 (46.1%)	1365 (48.9%)	1362 (48.9%)
+Partially Disordered	364 (31.0%)	1031 (37.0%)	1029 (37.0%)	471 (40.1%)	— (33.7%)	1202 (43.1%)	1200 (43.1%)	293 (24.9%)	763 (27.4%)	761 (27.3%)
+Moderately Disordered	194 (16.5%)	480 (17.2%)	479 (17.2%)	289 (24.6%)	— (21.0%)	753 (27.0%)	751 (27.0%)	150 (12.8%)	362 (13.0%)	361 (13.0%)
+Highly Disordered	260 (22.1%)	416 (14.9%)	416 (14.9%)	386 (32.8%)	— (39.8%)	739 (26.5%)	738 (26.5%)	191 (16.2%)	299 (10.7%)	299 (10.7%)
 N	1176	2789	2783	1176	20317	2789	2783	1176	2789	2783

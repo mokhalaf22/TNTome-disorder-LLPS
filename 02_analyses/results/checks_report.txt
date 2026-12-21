@@ -1,61 +1,61 @@
 === Disorder class versus CH-CDF quadrant ===
 CH_CDF_Quadrant          Q1_Disordered  Q2_Mixed  Q3_Ordered  Q4_Unusual
 Disorder_Classification                                                 
-Mostly Ordered                       3        23         412           5
-Partially Disordered                18        57         213          16
-Moderately Disordered               47        95          23           9
-Highly Disordered                  173        78           3           1
-chi-square = 890.4, df = 9, p = 7.2e-186; Cramer V = 0.50
+Mostly Ordered                       0         7         349           2
+Partially Disordered                13        61         272          18
+Moderately Disordered               51       106          27          10
+Highly Disordered                  177        79           3           1
+chi-square = 951.1, df = 9, p = 5.9e-199; Cramer V = 0.52
 row percentages:
 CH_CDF_Quadrant          Q1_Disordered  Q2_Mixed  Q3_Ordered  Q4_Unusual
 Disorder_Classification                                                 
-Mostly Ordered                     0.7       5.2        93.0         1.1
-Partially Disordered               5.9      18.8        70.1         5.3
-Moderately Disordered             27.0      54.6        13.2         5.2
-Highly Disordered                 67.8      30.6         1.2         0.4
+Mostly Ordered                     0.0       2.0        97.5         0.6
+Partially Disordered               3.6      16.8        74.7         4.9
+Moderately Disordered             26.3      54.6        13.9         5.2
+Highly Disordered                 68.1      30.4         1.2         0.4
 quadrant definitions in the data: Q1_Disordered: dCDF < 0, dCH >= 0, n = 241; Q2_Mixed: dCDF < 0, dCH < 0, n = 253; Q3_Ordered: dCDF >= 0, dCH < 0, n = 651; Q4_Unusual: dCDF >= 0, dCH >= 0, n = 31
-mostly ordered proteins predicted compact and ordered by both CH and CDF: 412 of 443; highly disordered proteins with dCDF < 0: 251 of 255
-PPIDR vs dCDF: Spearman rho = -0.831; PPIDR vs dCH: rho = 0.754
+mostly ordered proteins predicted compact and ordered by both CH and CDF: 349 of 358; highly disordered proteins with dCDF < 0: 256 of 260
+PPIDR vs dCDF: Spearman rho = -0.869; PPIDR vs dCH: rho = 0.767
 agreement of binary divisions (share of proteins classified alike, Cohen kappa):
-   disordered by CDF (Q1 or Q2) versus PPIDR >= 30%: n = 494 and 429; agreement 88.4%, kappa = 0.76
-   disordered by CDF (Q1 or Q2) versus PPIDR >= 50%: n = 494 and 255; agreement 79.0%, kappa = 0.54
-   disordered by CDF (Q1 or Q2) versus PPIDR >= 10%: n = 494 and 733; agreement 75.3%, kappa = 0.52
-   Q1 versus highly disordered: n = 241 and 255; agreement 87.2%, kappa = 0.62
-   Q3 versus PPIDR < 30%: n = 651 and 747; agreement 87.4%, kappa = 0.74
-highly disordered proteins in Q1 or Q2: 251 of 255; Q3 proteins with PPIDR < 30%: 625 of 651
-median PPIDR by quadrant: {'Q1_Disordered': 64.2, 'Q2_Mixed': 39.7, 'Q3_Ordered': 5.8, 'Q4_Unusual': 26.6}; Kruskal-Wallis p = 6.4e-153
-PPIDR vs dCDF: rho = -0.83, p = 2.0e-301; PPIDR vs dCH: rho = 0.75, p = 9.9e-217
+   disordered by CDF (Q1 or Q2) versus PPIDR >= 30%: n = 494 and 454; agreement 89.6%, kappa = 0.78
+   disordered by CDF (Q1 or Q2) versus PPIDR >= 50%: n = 494 and 260; agreement 79.4%, kappa = 0.55
+   disordered by CDF (Q1 or Q2) versus PPIDR >= 10%: n = 494 and 818; agreement 71.3%, kappa = 0.46
+   Q1 versus highly disordered: n = 241 and 260; agreement 87.5%, kappa = 0.63
+   Q3 versus PPIDR < 30%: n = 651 and 722; agreement 88.9%, kappa = 0.77
+highly disordered proteins in Q1 or Q2: 256 of 260; Q3 proteins with PPIDR < 30%: 621 of 651
+median PPIDR by quadrant: {'Q1_Disordered': 64.2, 'Q2_Mixed': 40.1, 'Q3_Ordered': 9.4, 'Q4_Unusual': 26.6}; Kruskal-Wallis p = 9.3e-168
+PPIDR vs dCDF: rho = -0.87, p = 0.0e+00; PPIDR vs dCH: rho = 0.77, p = 1.8e-228
 
 === Class distribution by predictor ===
 predictor    n  mean_PPIDR  median_PPIDR  Mostly Ordered  Partially Disordered  Moderately Disordered  Highly Disordered  pct_highly_disordered  pct_mostly_ordered  spearman_with_MDP
-      MDP 1176       27.59         17.62             443                   304                    174                255                  21.68               37.67               1.00
-    VSL2B 1176       41.98         34.83              30                   471                    289                386                  32.82                2.55               0.91
-     VLXT 1176       36.96         32.81              63                   449                    363                301                  25.60                5.36               0.83
-      VL3 1176       35.44         28.80             282                   327                    225                342                  29.08               23.98               0.91
+      MDP 1176       29.65         21.28             358                   364                    194                260                  22.11               30.44               1.00
+    VSL2B 1176       41.98         34.83              30                   471                    289                386                  32.82                2.55               0.94
+     VLXT 1176       36.96         32.81              63                   449                    363                301                  25.60                5.36               0.87
+      VL3 1176       35.44         28.80             282                   327                    225                342                  29.08               23.98               0.95
  IUPred_S 1176       20.83         13.79             471                   411                    171                123                  10.46               40.05               0.91
- IUPred_L 1176       22.99         12.65             542                   293                    150                191                  16.24               46.09               0.92
-PONDR_FIT 1176       29.72         20.75             295                   435                    189                257                  21.85               25.09               0.92
+ IUPred_L 1176       22.99         12.65             542                   293                    150                191                  16.24               46.09               0.91
+PONDR_FIT 1176       29.72         20.75             295                   435                    189                257                  21.85               25.09               0.94
 proteins called highly disordered by all six individual predictors: 119; by at least four: 235; by none: 751
 
 === RIDAO consensus versus D2P2 over the whole TNTome ===
-proteins found in D2P2: 1145 of 1177; compared: 1144; Pearson r = 0.962; Spearman rho = 0.949; mean absolute difference = 4.83 points; same class: 80.7%
-restricted to the highly disordered set (as in the manuscript): n = 246, Pearson r = 0.829
+proteins found in D2P2: 1145 of 1177; compared: 1144; Pearson r = 0.967; Spearman rho = 0.960; mean absolute difference = 4.33 points; same class: 82.4%
+restricted to the highly disordered set (as in the manuscript): n = 251, Pearson r = 0.838
 
 === Entry redundancy ===
 entries 1177; distinct genes 1171; entries without a gene name 0; unreviewed (TrEMBL) entries 11
  Gene UniProt_ID  Length  PPIDR_MDP Disorder_Classification  pLLPS  Is_TrEMBL_entry
-CAPZB     B1AK88     301       9.63          Mostly Ordered   0.47             True
+CAPZB     B1AK88     301      29.24    Partially Disordered   0.47             True
 CAPZB     P47756     272      26.84    Partially Disordered   0.39            False
 EEF1D     P29692     281      47.69   Moderately Disordered   0.92            False
 EEF1D     E9PL71     187      79.68       Highly Disordered   0.99             True
 EEF1D     E9PK06     139      68.35       Highly Disordered   0.98             True
-HLA-A     Q53Z42     365      11.23    Partially Disordered   0.36             True
-HLA-A     Q9GJ45     326      10.43    Partially Disordered   0.32             True
+HLA-A     Q53Z42     365      15.34    Partially Disordered   0.36             True
+HLA-A     Q9GJ45     326      23.62    Partially Disordered   0.32             True
 PDIA3     P30101     505       5.94          Mostly Ordered   0.19            False
-PDIA3     H7BZJ3     147       0.68          Mostly Ordered   0.14             True
+PDIA3     H7BZJ3     147       2.04          Mostly Ordered   0.14             True
  TPM1     H7BYY1     248      99.60       Highly Disordered   0.78             True
  TPM1     P09493     284      90.49       Highly Disordered   0.89            False
-one entry per gene (reviewed entry preferred): n = 1171; classes [441, 303, 174, 252] = [np.float64(37.7), np.float64(25.9), np.float64(14.9), np.float64(21.5)] %; drivers among scored highly disordered: 216 of 250
+one entry per gene (reviewed entry preferred): n = 1171; classes [357, 362, 194, 257] = [np.float64(30.5), np.float64(30.9), np.float64(16.6), np.float64(22.0)] %; drivers among scored highly disordered: 217 of 255
 
 === Abundance in the TNT fraction versus the whole U2OS cell (Beck et al. 2011 copy numbers) ===
 U2OS proteins with a copy number: 7309; in the TNTome: 1080
@@ -81,16 +81,16 @@ Organelle (mitochondrion, ER, Golgi, endo-lysosomal) 110           57673.683    
                         RNA-binding / RNA processing 267          160291.429                 -0.013             0.970              48.689       0.087
         Structural: membrane, adhesion, cytoskeleton 143           44472.714                 -0.060             0.871              46.154       0.821
                                Translation machinery 196          278254.011                  0.334             2.160              62.755       0.000
-                                   Predicted drivers 194           75195.361                 -0.043             0.905              47.423       0.606
+                                   Predicted drivers 195           75227.915                 -0.034             0.924              47.692       0.606
                                  Driver-network hubs  21          367869.388                  0.209             1.620              61.905       0.055
-                                   Highly disordered 225           77657.484                  0.045             1.108              52.889       0.208
-                                      Mostly ordered 416          174799.367                 -0.092             0.809              43.750       0.014
+                                   Highly disordered 229           77717.065                  0.041             1.099              52.838       0.216
+                                      Mostly ordered 335          161206.329                 -0.103             0.789              41.791       0.006
 hubs: NCL 7.8x, SRSF2 7.4x, SRSF3 6.5x, HNRNPD 6.0x, HNRNPDL 5.4x, YBX1 5.0x, NPM1 4.5x, FUS 3.9x, HNRNPC 3.4x, HNRNPA2B1 2.3x, G3BP1 1.6x, HNRNPA1 1.3x, ILF3 1.2x, SFPQ 1.0x, HNRNPU 0.9x, SNRNP70 0.7x, SRSF1 0.6x, KHDRBS1 0.5x, RBMX 0.4x, HNRNPM 0.3x, ALYREF 0.2x
 
 === Detection across the 12 preparations ===
    all: n = 1177; detected in all 12: 52.3%; median abundance percentile 50
-   predicted drivers: n = 219; detected in all 12: 59.4%; median abundance percentile 46
-   other proteins: n = 958; detected in all 12: 50.6%; median abundance percentile 51
+   predicted drivers: n = 220; detected in all 12: 59.5%; median abundance percentile 47
+   other proteins: n = 957; detected in all 12: 50.6%; median abundance percentile 50
    driver-network hubs: n = 21; detected in all 12: 90.5%; median abundance percentile 76
-   highly disordered: n = 255; detected in all 12: 61.2%; median abundance percentile 51
-   mostly ordered: n = 443; detected in all 12: 47.0%; median abundance percentile 51
+   highly disordered: n = 260; detected in all 12: 61.5%; median abundance percentile 52
+   mostly ordered: n = 358; detected in all 12: 45.8%; median abundance percentile 50

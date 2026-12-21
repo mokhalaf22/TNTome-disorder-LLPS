@@ -1,0 +1,5 @@
+Group	TNTome_n	TNTome_pct	WholeProteome_pct (Mohammed & Uversky 2022, Fig. 8A)	Membrane_n	Membrane_pct
+Ordered (PPIDR < 10% or MDS < 0.15)	30	2.6	5.5	95	3.4
+Moderately disordered by both criteria	471	40.1	33.7	1202	43.1
+Moderately disordered by one criterion	246	20.9	21.0	681	24.4
+Highly disordered (PPIDR >= 30% and MDS >= 0.5)	429	36.5	39.8	811	29.1

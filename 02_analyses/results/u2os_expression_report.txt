@@ -6,14 +6,14 @@ U2OS against the median of all lines: median log2 ratio -0.005, Wilcoxon signed-
 within twofold of the median line: 86.2%; more than twofold higher in U2OS: 9.9%; more than twofold lower: 3.9%
   all predicted drivers (pLLPS >= 0.60): n = 328, median log2 ratio +0.101 (x1.07), Wilcoxon p = 7.41e-08
   scored non-drivers: n = 843, median log2 ratio -0.057 (x0.96), Wilcoxon p = 0.0735
-  highly disordered: n = 253, median log2 ratio +0.081 (x1.06), Wilcoxon p = 0.00154
-  highly disordered predicted drivers: n = 217, median log2 ratio +0.112 (x1.08), Wilcoxon p = 6.24e-07
+  highly disordered: n = 258, median log2 ratio +0.090 (x1.06), Wilcoxon p = 0.000676
+  highly disordered predicted drivers: n = 218, median log2 ratio +0.115 (x1.08), Wilcoxon p = 4.03e-07
   hubs: n = 21, median log2 ratio +0.117 (x1.08), Wilcoxon p = 0.0195
   predicted drivers against scored non-drivers: Mann-Whitney p = 1.31e-08
 the 7 osteosarcoma lines against the median of all lines: all TNTome median log2 ratio +0.141 (x1.10), Wilcoxon p = 1.07e-35; predicted drivers +0.225 (x1.17), p = 1.45e-25
 the 6 osteosarcoma lines other than U2OS against the median of all lines: all TNTome median log2 ratio +0.165 (x1.12), Wilcoxon p = 3.2e-40; predicted drivers +0.240 (x1.18), p = 8.29e-24
 proteins most specific to U2OS (fold over the median line; rank):
-  1. DHRS2 (510x; PPIDR 0%, pLLPS 0.15); 2. KRT17 (174x; PPIDR 40%, pLLPS 0.79); 3. THY1 (94x; PPIDR 0%, pLLPS 0.16); 4. MAGEB2 (90x; PPIDR 39%, pLLPS 0.50); 5. MAGEA4 (87x; PPIDR 38%, pLLPS 0.62); 6. EDIL3 (73x; PPIDR 6%, pLLPS 0.22); 7. RBP1 (57x; PPIDR 1%, pLLPS 0.11); 8. SPARC (53x; PPIDR 24%, pLLPS 0.14); 9. FLNC (51x; PPIDR 18%, pLLPS 0.83); 10. CPA4 (51x; PPIDR 5%, pLLPS 0.28); 11. NTM (49x; PPIDR 0%, pLLPS 0.14); 12. COL1A1 (45x; PPIDR 81%, pLLPS 1.00)
+  1. DHRS2 (510x; PPIDR 1%, pLLPS 0.15); 2. KRT17 (174x; PPIDR 40%, pLLPS 0.79); 3. THY1 (94x; PPIDR 0%, pLLPS 0.16); 4. MAGEB2 (90x; PPIDR 39%, pLLPS 0.50); 5. MAGEA4 (87x; PPIDR 38%, pLLPS 0.62); 6. EDIL3 (73x; PPIDR 6%, pLLPS 0.22); 7. RBP1 (57x; PPIDR 4%, pLLPS 0.11); 8. SPARC (53x; PPIDR 24%, pLLPS 0.14); 9. FLNC (51x; PPIDR 18%, pLLPS 0.83); 10. CPA4 (51x; PPIDR 8%, pLLPS 0.28); 11. NTM (49x; PPIDR 0%, pLLPS 0.14); 12. COL1A1 (45x; PPIDR 81%, pLLPS 1.00)
   SPARC: rank 8, 53.0x the median line, U2OS percentile 84, PPIDR 24.1%, pLLPS 0.142, Partially Disordered
   COL1A1: rank 12, 45.3x the median line, U2OS percentile 88, PPIDR 81.1%, pLLPS 0.998, Highly Disordered
   EZR: rank 466, 1.1x the median line, U2OS percentile 53, PPIDR 51.0%, pLLPS 0.751, Highly Disordered

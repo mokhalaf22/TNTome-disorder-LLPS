@@ -1,107 +1,107 @@
 === Figure 15 contingency tables (2 x 2, Fisher exact, BH-adjusted over six compartments) ===
-Predicted drivers (219) vs all other TNTome proteins (958)
+Predicted drivers (220) vs all other TNTome proteins (957)
   compartment  group_in  group_out  rest_in  rest_out  group_pct  rest_pct  all_TNTome_pct  odds_ratio  ci95_low  ci95_high  fisher_p   fdr
-      Nuclear       127         92      442       516     57.991    46.138          48.343       1.612     1.185      2.195     0.002 0.003
- Cytoskeletal        45        174      134       824     20.548    13.987          15.208       1.590     1.066      2.341     0.021 0.026
-     Membrane       108        111      542       416     49.315    56.576          55.225       0.747     0.550      1.013     0.060 0.060
-      Exosome        49        170      508       450     22.374    53.027          47.324       0.255     0.178      0.363     0.000 0.000
-    Ribosomal         7        212       83       875      3.196     8.664           7.647       0.348     0.134      0.765     0.004 0.007
-Mitochondrial         5        214      148       810      2.283    15.449          12.999       0.128     0.040      0.311     0.000 0.000
-Highly disordered (255) vs all other TNTome proteins (922)
+      Nuclear       127         93      442       515     57.727    46.186          48.343       1.591     1.171      2.166     0.002 0.004
+ Cytoskeletal        46        174      133       824     20.909    13.898          15.208       1.638     1.101      2.406     0.012 0.015
+     Membrane       109        111      541       416     49.545    56.531          55.225       0.755     0.557      1.024     0.071 0.071
+      Exosome        50        170      507       450     22.727    52.978          47.324       0.261     0.182      0.370     0.000 0.000
+    Ribosomal         7        213       83       874      3.182     8.673           7.647       0.346     0.133      0.761     0.004 0.007
+Mitochondrial         5        215      148       809      2.273    15.465          12.999       0.127     0.040      0.309     0.000 0.000
+Highly disordered (260) vs all other TNTome proteins (917)
   compartment  group_in  group_out  rest_in  rest_out  group_pct  rest_pct  all_TNTome_pct  odds_ratio  ci95_low  ci95_high  fisher_p   fdr
-      Nuclear       138        117      431       491     54.118    46.746          48.343       1.344     1.008      1.793     0.040 0.060
- Cytoskeletal        52        203      127       795     20.392    13.774          15.208       1.604     1.097      2.319     0.013 0.027
-     Membrane       128        127      522       400     50.196    56.616          55.225       0.772     0.579      1.030     0.075 0.090
-      Exosome        62        193      495       427     24.314    53.688          47.324       0.277     0.199      0.383     0.000 0.000
-    Ribosomal        20        235       70       852      7.843     7.592           7.647       1.036     0.584      1.765     0.894 0.894
-Mitochondrial         7        248      146       776      2.745    15.835          12.999       0.150     0.059      0.323     0.000 0.000
-Drivers (219) vs highly disordered non-drivers (36)
+      Nuclear       141        119      428       489     54.231    46.674          48.343       1.354     1.017      1.803     0.035 0.052
+ Cytoskeletal        55        205      124       793     21.154    13.522          15.208       1.716     1.181      2.469     0.003 0.007
+     Membrane       130        130      520       397     50.000    56.707          55.225       0.763     0.574      1.016     0.057 0.068
+      Exosome        64        196      493       424     24.615    53.762          47.324       0.281     0.203      0.386     0.000 0.000
+    Ribosomal        20        240       70       847      7.692     7.634           7.647       1.008     0.569      1.718     1.000 1.000
+Mitochondrial         8        252      145       772      3.077    15.812          12.999       0.169     0.071      0.349     0.000 0.000
+Drivers (220) vs highly disordered non-drivers (40)
   compartment  group_in  group_out  rest_in  rest_out  group_pct  rest_pct  all_TNTome_pct  odds_ratio  ci95_low  ci95_high  fisher_p   fdr
-      Nuclear       127         92       11        25     57.991    30.556          48.343       3.137     1.399      7.407     0.003 0.010
- Cytoskeletal        45        174        7        29     20.548    19.444          15.208       1.071     0.423      3.087     1.000 1.000
-     Membrane       108        111       20        16     49.315    55.556          55.225       0.778     0.357      1.677     0.590 0.708
-      Exosome        49        170       13        23     22.374    36.111          47.324       0.510     0.228      1.185     0.093 0.186
-    Ribosomal         7        212       13        23      3.196    36.111           7.647       0.058     0.018      0.179     0.000 0.000
-Mitochondrial         5        214        2        34      2.283     5.556          12.999       0.397     0.062      4.349     0.258 0.387
+      Nuclear       127         93       14        26     57.727      35.0          48.343       2.536     1.196      5.541     0.010 0.029
+ Cytoskeletal        46        174        9        31     20.909      22.5          15.208       0.911     0.388      2.333     0.834 0.864
+     Membrane       109        111       21        19     49.545      52.5          55.225       0.888     0.426      1.845     0.864 0.864
+      Exosome        50        170       14        26     22.727      35.0          47.324       0.546     0.253      1.225     0.111 0.167
+    Ribosomal         7        213       13        27      3.182      32.5           7.647       0.068     0.021      0.206     0.000 0.000
+Mitochondrial         5        215        3        37      2.273       7.5          12.999       0.287     0.054      1.938     0.109 0.167
 
 === Disorder and LLPS by curated UniProt localization (one label per protein) ===
                localization   n  median_PPIDR  mean_PPIDR  MostOrd  PartDis  ModeDis  HighDis  n_pLLPS_scored  median_pLLPS  n_drivers  drivers_pct_of_all  n_driver_hubs  median_iBAQ_percentile  pct_in_all_12_preps
-               Nucleus only 136          46.6        45.4     12.5     19.9     23.5     44.1             136           0.6         73                53.7              6                    44.0                 50.0
-               Cytoskeleton  97          24.1        36.0     35.1     20.6     13.4     30.9              95           0.3         38                39.2              0                    55.4                 55.7
-      Nucleus and cytoplasm 303          21.8        30.6     29.7     30.4     14.5     25.1             302           0.3        101                33.3             15                    59.6                 60.7
-                      Other   6          20.5        21.6     50.0      0.0     50.0      0.0               6           0.3          2                33.3              0                    56.9                 66.7
-        No curated location 104          15.9        24.6     41.3     28.8     14.4     15.4             104           0.3         26                25.0              0                    50.4                 46.2
-   Cell membrane / junction 111          14.5        20.6     37.8     33.3     18.0     10.8             111           0.3         23                20.7              0                    38.1                 53.2
-                  Cytoplasm 238          13.2        23.7     45.0     22.7     15.1     17.2             238           0.2         45                18.9              0                    52.8                 50.8
-ER / Golgi / endo-lysosomal  85          11.8        19.9     48.2     28.2      7.1     16.5              85           0.3         13                15.3              0                    43.0                 43.5
-                   Secreted  32           8.2        22.4     53.1     21.9      6.2     18.8              32           0.2          8                25.0              0                    43.9                 43.8
-              Mitochondrion  65           3.1         8.1     75.4     20.0      4.6      0.0              65           0.2          1                 1.5              0                    42.9                 40.0
-PPIDR differs by localization: Kruskal-Wallis p = 2.0e-26; highly disordered share: chi-square p = 8.4e-14
+               Nucleus only 136          47.4        46.9      7.4     23.5     24.3     44.9             136           0.6         73                53.7              6                    44.0                 50.0
+               Cytoskeleton  97          24.7        37.6     29.9     23.7     13.4     33.0              95           0.3         38                39.2              0                    55.4                 55.7
+                      Other   6          24.4        24.3     16.7     33.3     50.0      0.0               6           0.3          2                33.3              0                    56.9                 66.7
+      Nucleus and cytoplasm 303          23.5        32.4     23.1     34.7     16.8     25.1             302           0.3        101                33.3             15                    59.6                 60.7
+        No curated location 104          19.7        27.3     33.7     32.7     16.3     17.3             104           0.3         26                25.0              0                    50.4                 46.2
+                  Cytoplasm 238          17.9        26.3     36.1     28.6     18.1     17.2             238           0.2         45                18.9              0                    52.8                 50.8
+   Cell membrane / junction 111          16.5        22.4     30.6     38.7     19.8     10.8             111           0.3         23                20.7              0                    38.1                 53.2
+ER / Golgi / endo-lysosomal  85          13.6        21.8     38.8     36.5      8.2     16.5              85           0.3         13                15.3              0                    43.0                 43.5
+                   Secreted  32           9.0        23.1     53.1     21.9      6.2     18.8              32           0.2          8                25.0              0                    43.9                 43.8
+              Mitochondrion  65           7.4        11.3     66.2     29.2      4.6      0.0              65           0.2          1                 1.5              0                    42.9                 40.0
+PPIDR differs by localization: Kruskal-Wallis p = 7.0e-25; highly disordered share: chi-square p = 2.6e-14
 
 === Overlapping GO cellular-component terms (a protein can carry several) ===
          term   n  pct_of_TNTome  median_PPIDR  pct_HD  n_drivers  pct_drivers
-      nucleus 754           64.1          22.3    24.8        163         21.6
-    cytoplasm 911           77.4          17.4    20.9        160         17.6
-     membrane 588           50.0          17.3    18.5         89         15.1
- cytoskeleton 221           18.8          26.8    29.4         57         25.8
-mitochondrion 153           13.0           7.2     4.6          5          3.3
-     er_golgi 216           18.4          16.2    17.6         29         13.4
-     ribosome  90            7.6          31.6    22.2          7          7.8
-      exosome 556           47.2          11.4    11.2         49          8.8
+      nucleus 754           64.1          24.1    25.3        164         21.8
+    cytoplasm 911           77.4          21.0    21.4        161         17.7
+     membrane 588           50.0          20.1    18.9         90         15.3
+ cytoskeleton 221           18.8          27.7    30.8         58         26.2
+mitochondrion 153           13.0          12.2     5.2          5          3.3
+     er_golgi 216           18.4          20.1    17.6         29         13.4
+     ribosome  90            7.6          34.9    22.2          7          7.8
+      exosome 556           47.2          14.0    11.5         50          9.0
 nuclear annotation of any kind: 754; of these also cytoplasm/cytosol: 633; nucleus without cytoplasm, membrane or exosome term: 73
-predicted drivers (219): any nuclear term 163; nuclear and cytoplasmic 119; nucleus only 56; no nuclear term 56
+predicted drivers (220): any nuclear term 164; nuclear and cytoplasmic 120; nucleus only 56; no nuclear term 56
 
 === Heuristic role classes (structural machinery versus candidate cargo) ===
                                                 role   n  median_PPIDR  pct_HD  pct_MO  n_drivers  pct_drivers  n_driver_hubs  median_iBAQ_percentile  pct_TNT_only_or_enriched
-                        RNA-binding / RNA processing 281          31.1    35.2    26.3         92         32.7             14                    54.2                      45.5
-                               Translation machinery 203          26.6    24.1    26.1         35         17.2              7                    73.0                      55.1
-        Structural: membrane, adhesion, cytoskeleton 171          15.4    18.1    38.0         27         15.8              0                    39.8                      28.6
-                         Other cytosolic and nuclear 409          12.7    15.6    45.0         56         13.7              0                    45.7                      55.4
-Organelle (mitochondrion, ER, Golgi, endo-lysosomal) 113           7.2    10.6    59.3          9          8.0              0                    40.4                      69.8
+                        RNA-binding / RNA processing 281          31.6    35.2    21.7         92         32.7             14                    54.2                      45.5
+                               Translation machinery 203          27.7    24.6    17.2         36         17.7              7                    73.0                      55.1
+        Structural: membrane, adhesion, cytoskeleton 171          18.0    18.7    30.4         27         15.8              0                    39.8                      28.6
+                         Other cytosolic and nuclear 409          16.4    16.4    38.4         56         13.7              0                    45.7                      55.4
+Organelle (mitochondrion, ER, Golgi, endo-lysosomal) 113          12.2    10.6    46.9          9          8.0              0                    40.4                      69.8
 
 === GO enrichment of the predicted drivers with the TNTome as background (Fisher exact, BH) ===
-terms tested (10 or more TNTome proteins): 404; significant at FDR < 0.05: 52 (34 enriched, 18 depleted)
+terms tested (10 or more TNTome proteins): 404; significant at FDR < 0.05: 51 (33 enriched, 18 depleted)
   top enriched:
-     RNA binding                                                123/219 vs 296/958  OR  2.87  FDR 1.1e-09
-     nuclear speck                                               27/219 vs  22/958  OR  5.98  FDR 6.7e-07
-     mRNA processing                                             22/219 vs  15/958  OR  7.02  FDR 2.3e-06
-     mRNA splicing, via spliceosome                              29/219 vs  35/958  OR  4.03  FDR 2.6e-05
-     mRNA binding                                                29/219 vs  37/958  OR  3.80  FDR 4.5e-05
-     spliceosomal complex                                        20/219 vs  22/958  OR  4.28  FDR 4.0e-04
-     nucleoplasm                                                107/219 vs 317/958  OR  1.93  FDR 5.2e-04
-     negative regulation of transcription by RNA polymerase II   22/219 vs  28/958  OR  3.71  FDR 5.6e-04
-     RNA splicing                                                18/219 vs  19/958  OR  4.43  FDR 5.8e-04
-     double-stranded DNA binding                                 12/219 vs   8/958  OR  6.88  FDR 9.6e-04
-     positive regulation of mRNA splicing, via spliceosome       10/219 vs   5/958  OR  9.12  FDR 1.2e-03
-     DNA binding                                                 29/219 vs  49/958  OR  2.83  FDR 1.3e-03
-     stress fiber                                                11/219 vs   7/958  OR  7.18  FDR 1.4e-03
-     chromatin binding                                           16/219 vs  18/958  OR  4.12  FDR 2.1e-03
+     RNA binding                                                123/220 vs 296/957  OR  2.83  FDR 2.0e-09
+     nuclear speck                                               27/220 vs  22/957  OR  5.95  FDR 7.4e-07
+     mRNA processing                                             22/220 vs  15/957  OR  6.98  FDR 2.5e-06
+     mRNA splicing, via spliceosome                              29/220 vs  35/957  OR  4.00  FDR 2.9e-05
+     mRNA binding                                                29/220 vs  37/957  OR  3.78  FDR 4.9e-05
+     spliceosomal complex                                        20/220 vs  22/957  OR  4.25  FDR 4.3e-04
+     negative regulation of transcription by RNA polymerase II   22/220 vs  28/957  OR  3.69  FDR 6.2e-04
+     nucleoplasm                                                107/220 vs 317/957  OR  1.91  FDR 6.2e-04
+     RNA splicing                                                18/220 vs  19/957  OR  4.40  FDR 6.2e-04
+     double-stranded DNA binding                                 12/220 vs   8/957  OR  6.84  FDR 1.0e-03
+     positive regulation of mRNA splicing, via spliceosome       10/220 vs   5/957  OR  9.07  FDR 1.2e-03
+     DNA binding                                                 29/220 vs  49/957  OR  2.81  FDR 1.4e-03
+     stress fiber                                                11/220 vs   7/957  OR  7.14  FDR 1.5e-03
+     chromatin binding                                           16/220 vs  18/957  OR  4.09  FDR 2.2e-03
   top depleted:
-     extracellular exosome                                       49/219 vs 507/958  OR  0.26  FDR 3.3e-14
-     mitochondrion                                                5/219 vs 132/958  OR  0.15  FDR 5.9e-06
-     ATP binding                                                  8/219 vs 145/958  OR  0.21  FDR 3.5e-05
-     cytosol                                                    108/219 vs 634/958  OR  0.50  FDR 2.0e-04
-     melanosome                                                   0/219 vs  58/958  OR  0.00  FDR 2.8e-04
-     extracellular region                                        11/219 vs 150/958  OR  0.28  FDR 3.7e-04
-     mitochondrial matrix                                         0/219 vs  54/958  OR  0.00  FDR 5.2e-04
-     ATP hydrolysis activity                                      1/219 vs  55/958  OR  0.08  FDR 2.8e-03
+     extracellular exosome                                       50/220 vs 506/957  OR  0.26  FDR 7.5e-14
+     mitochondrion                                                5/220 vs 132/957  OR  0.15  FDR 5.9e-06
+     ATP binding                                                  8/220 vs 145/957  OR  0.21  FDR 3.5e-05
+     cytosol                                                    109/220 vs 633/957  OR  0.50  FDR 2.7e-04
+     melanosome                                                   0/220 vs  58/957  OR  0.00  FDR 2.7e-04
+     extracellular region                                        11/220 vs 150/957  OR  0.28  FDR 3.7e-04
+     mitochondrial matrix                                         0/220 vs  54/957  OR  0.00  FDR 5.5e-04
+     ATP hydrolysis activity                                      1/220 vs  55/957  OR  0.07  FDR 2.7e-03
 
 === STRING enrichment (v12.0) of the drivers: genome background (manuscript) versus TNTome background ===
     category  significant_genome_background  significant_TNTome_background  retained
-     Process                            153                             30        29
-    Function                             49                              7         6
-   Component                             88                              5         5
+     Process                            154                             33        32
+    Function                             49                              6         5
+   Component                             89                              5         5
         KEGG                              4                              1         1
-        RCTM                             37                              2         2
+        RCTM                             41                              2         2
 WikiPathways                              4                              1         1
-COMPARTMENTS                             68                              6         6
-     Keyword                             33                             15        13
+COMPARTMENTS                             66                              6         6
+     Keyword                             33                             16        14
     InterPro                             14                              3         3
        SMART                              6                              1         1
-  KEGG: Spliceosome (27/60, FDR 4.2e-02)
-  RCTM: Processing of Capped Intron-Containing Pre-mRNA (42/91, FDR 1.2e-03); mRNA Splicing - Major Pathway (35/81, FDR 1.8e-02)
-  WikiPathways: mRNA processing (28/62, FDR 4.4e-02)
-  Process: Regulation of RNA metabolic process (90/257, FDR 2.2e-05); mRNA processing (48/102, FDR 1.6e-04); Regulation of gene expression (114/388, FDR 1.6e-04); mRNA metabolic process (53/120, FDR 1.6e-04); Regulation of nucleobase-containing compound metabolic process (94/294, FDR 1.6e-04); Regulation of mRNA metabolic process (40/74, FDR 1.6e-04); RNA metabolic process (73/218, FDR 9.1e-04); Negative regulation of nucleobase-containing compound metabolic process (47/111, FDR 9.1e-04)
-  Function: Nucleic acid binding (138/509, FDR 4.0e-05); RNA binding (126/447, FDR 4.0e-05); mRNA binding (48/104, FDR 4.0e-05); DNA binding (53/133, FDR 2.6e-04); Double-stranded DNA binding (27/53, FDR 5.3e-03); Chromatin binding (24/50, FDR 2.6e-02); mRNA 3-UTR binding (18/33, FDR 4.8e-02)
-  Component: Nuclear body (38/81, FDR 2.0e-03); Nuclear speck (28/50, FDR 2.0e-03); Nuclear protein-containing complex (54/153, FDR 4.8e-03); Nucleoplasm (110/436, FDR 3.3e-02); Spliceosomal complex (28/64, FDR 3.3e-02)
-  KEGG terms significant against the genome: Spliceosome (27, FDR 4.6e-22); RNA transport (13, FDR 1.0e-05); Amyotrophic lateral sclerosis (16, FDR 3.1e-04); mRNA surveillance pathway (8, FDR 1.2e-03)
+  KEGG: Spliceosome (27/60, FDR 4.5e-02)
+  RCTM: Processing of Capped Intron-Containing Pre-mRNA (42/91, FDR 1.4e-03); mRNA Splicing - Major Pathway (35/81, FDR 2.0e-02)
+  WikiPathways: mRNA processing (28/62, FDR 4.8e-02)
+  Process: Regulation of RNA metabolic process (91/257, FDR 1.3e-05); Regulation of mRNA metabolic process (41/74, FDR 7.1e-05); Regulation of gene expression (115/388, FDR 7.7e-05); Regulation of nucleobase-containing compound metabolic process (95/294, FDR 7.7e-05); mRNA processing (48/102, FDR 8.1e-05); mRNA metabolic process (53/120, FDR 8.1e-05); Negative regulation of nucleobase-containing compound metabolic process (47/111, FDR 1.0e-03); RNA metabolic process (73/218, FDR 1.1e-03)
+  Function: Nucleic acid binding (139/509, FDR 2.9e-05); RNA binding (127/447, FDR 2.9e-05); mRNA binding (48/104, FDR 4.5e-05); DNA binding (53/133, FDR 2.9e-04); Double-stranded DNA binding (27/53, FDR 5.7e-03); Chromatin binding (24/50, FDR 2.8e-02)
+  Component: Nuclear body (38/81, FDR 2.2e-03); Nuclear speck (28/50, FDR 2.2e-03); Nuclear protein-containing complex (54/153, FDR 5.4e-03); Nucleoplasm (110/436, FDR 3.6e-02); Spliceosomal complex (28/64, FDR 3.6e-02)
+  KEGG terms significant against the genome: Spliceosome (27, FDR 5.2e-22); RNA transport (13, FDR 1.1e-05); Amyotrophic lateral sclerosis (16, FDR 3.3e-04); mRNA surveillance pathway (8, FDR 1.3e-03)

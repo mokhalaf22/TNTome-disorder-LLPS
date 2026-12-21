@@ -69,7 +69,8 @@ def load_all_data(proj):
     print(f"  D2P2: {len(data['d2p2'])}")
 
     # FuzDrop
-    data['fuzdrop'] = pd.read_csv(os.path.join(proj, 'fuzdrop_drivers.csv'))
+    # scores of the highly disordered set, collected by 09_extract_drivers.py from the stored FuzDrop runs
+    data['fuzdrop'] = pd.read_csv(os.path.join(proj, 'fuzdrop_highly_disordered.csv'))
     print(f"  FuzDrop: {len(data['fuzdrop'])}")
 
     # FuzDrop errors

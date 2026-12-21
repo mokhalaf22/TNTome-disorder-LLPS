@@ -62,7 +62,7 @@ python3 check_reproduction.py
 ```
 
 This reruns, in a temporary copy of the archive, every script that needs no network access and compares each
-file a script writes with the stored one (46 runs, about 5 minutes; 37 runs when the raw-output archive is not
+file a script writes with the stored one (47 runs, about 5 minutes; 37 runs when the raw-output archive is not
 unpacked). The stored files are not touched. Each run is reported as
 
 - `identical`: every written file equals the stored one byte for byte;

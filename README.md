@@ -318,7 +318,7 @@ The first sheet of Supplementary Data 1 defines every column of every sheet.
 | AFflecto (`https://moma.laas.fr/applications/AFflecto/`) | manual submission of the AlphaFold models of the 17 most ordered proteins (default settings; 1 July and 20 December 2026) and of HMGB2 (default settings; 20 conformers requested, 28 returned) | the proteins are listed in `01_protein_table/outputs/afflecto_summary.tsv` | `01_protein_table/outputs/afflecto_summary.tsv`, `afflecto_rg.json` |
 
 Details of the FuzDrop runs: of the 771 sequences of `fuzdrop_remaining.fasta`, 769 were scored (the two
-thymosins, 44 residues, are below the length FuzDrop accepts; TXNRD1 was not submitted because of its
+thymosins, 44 residues each, returned no result in two separate submissions; TXNRD1 was not submitted because of its
 selenocysteine). Of the control sample, all 1,227 sequences were scored: 1,197 control proteins and 30 TNTome
 proteins that had been scored before, all 30 with the same score as before.
 
